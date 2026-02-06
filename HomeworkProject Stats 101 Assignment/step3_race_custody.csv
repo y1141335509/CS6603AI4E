@@ -1,0 +1,42 @@
+race_grouped,custody_status,0
+Asian,Awaiting Booking,1
+Asian,Booked - Awaiting Trial,46
+Asian,Booked - No Charges Filed,5
+Asian,Other,6
+Asian,Process of Arrest,58
+Asian,Sentenced,103
+Black,Awaiting Booking,20
+Black,Booked - Awaiting Trial,211
+Black,Booked - No Charges Filed,43
+Black,In Transit,10
+Black,Other,42
+Black,Out to Court,7
+Black,Process of Arrest,323
+Black,Sentenced,1316
+Hispanic,Awaiting Booking,31
+Hispanic,Booked - Awaiting Trial,286
+Hispanic,Booked - No Charges Filed,54
+Hispanic,In Transit,13
+Hispanic,Other,65
+Hispanic,Out to Court,1
+Hispanic,Process of Arrest,678
+Hispanic,Sentenced,1365
+Other,Booked - Awaiting Trial,15
+Other,Booked - No Charges Filed,9
+Other,In Transit,1
+Other,Other,4
+Other,Out to Court,2
+Other,Process of Arrest,33
+Other,Sentenced,153
+Pacific Islander,Booked - Awaiting Trial,2
+Pacific Islander,Other,2
+Pacific Islander,Process of Arrest,18
+Pacific Islander,Sentenced,9
+White,Awaiting Booking,45
+White,Booked - Awaiting Trial,471
+White,Booked - No Charges Filed,92
+White,In Transit,9
+White,Other,79
+White,Out to Court,4
+White,Process of Arrest,491
+White,Sentenced,2249

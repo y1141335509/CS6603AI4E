@@ -1,0 +1,18 @@
+[00:00:00]
+>> Another descriptive stat that is quite useful is the frequency distribution. A frequency distribution enables you to tally up the number of times a specific data item occurs, which is called the frequency of that item. With a cumulative frequency distribution, you can also find a running total of frequencies.
+
+[00:00:20]
+It is useful to know the running total of the frequencies as this can tell you the total number of data items at different timestamps. In this example, we show the frequency distribution of a data set of 26 children of ages 1 to 6 years using quantitative values, as well as grouped frequency distributions using categories.
+
+[00:00:44]
+Of course, I would be amiss if I didn't also show you how frequency distributions can also be used to mislead. As shown on this graph, the total rock climber count of Lake Louise, Alberta was recorded over 30-day period. From the graph, it looks like the number of rock climbers is growing over time.
+
+[00:01:05]
+This would be a perfect graph if I was trying to pitch for more resources to mange this growth. Of course, the graph in question is actually showing a cumulative frequency distribution. A second graph shows the actual frequency distribution. As you see over the 30 day period, there doesn't seem to be that amazingly large growth as in the first graph.
+
+[00:01:28]
+But I can label each with the title frequency distribution, and I was still be telling the truth. But if you'll notice in the first graph, it does have the cumulative up in the corner. But most people are not going to focus on that. They're going to focus on the entire graph and the heading, number of rock climbers.
+
+[00:01:50]
+And so this is another way of changing and misleading, depending on whether you're doing frequency distribution or cumulative frequency distribution.
+

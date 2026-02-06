@@ -1,0 +1,24 @@
+[00:00:00]
+>> Another interesting descriptive stat is variability. Variability, also known as dispersion, is used to measure the amount of scatter in a dataset. It's a useful measure to indicate how well the average characterizes the data as a whole. To understand how well an average characterizes a set of observations, let us consider the following two sets of data.
+
+[00:00:25]
+For A, we have 30, 50, 70, and for dataset B, we have 40, 50, and 60. If we compute the mean of both datasets, they would be the same, it would be 50. But there is a larger dispersion in the observations for data set A versus in data set B.
+
+[00:00:45]
+Thus the mean of data set B is a better representation of the data than is in the case for data set A. Just as with average, there are a variety of methods that can be used to compute variability. Including range, variance, standard deviation, interquartile range and etc. Range, for example, can be used to compute the difference between the largest and the smallest observations.
+
+[00:01:14]
+It's one of the crudest measures of variability. Variance computes the average of the squares of the deviations of the observations from their mean. Whereas standard deviation is the square root of the variance. To represent variability using interquartile range, we must first define quartiles. A quartile is a representation of the data as divided into four regions that cover the total range of observed values.
+
+[00:01:45]
+The cut points of these regions are known as quartiles. The first quartile, Q1, is the first 25% of the data. The second quartile, Q2, is between the 25th and 50th percentage points in the data. Know that the upper bound of Q2 is also the median. Third quartile, Q3, is the 25% of the data lying between the median and the 75% cut point in the data.
+
+[00:02:13]
+We can represent the quartiles associated with the dataset using a fine number summary which includes the smallest minimum observation. The first quartile Q1, the median Q2, the third quartile Q3 and then the largest maximum observation written or from smallest to largest. Now let's look at how variability can be used in a good way.
+
+[00:02:38]
+In this graph, researchers wanted to showcase how the Arctic Sea ice volume has dramatically declined over time. Of course, that message is there in the graph, but is probably not obvious, except maybe that it has pretty colors and the words Arctic Death Spiral in the corner. Instead, if you unroll this data and showcase the year to year variability using portals instead, the message becomes a little clearer.
+
+[00:03:09]
+You can see that there is a decline of some sort. And this is much more representative of the variability, as well as the median, that researchers probably wanted to project.
+

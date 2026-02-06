@@ -1,0 +1,54 @@
+[00:00:00]
+>> Before we move on to the next lesson, I'd like to provide a brief review of some of the unintended consequences that have recently impacted people using AI and machine learning algorithms. Later on in this course, we will discuss these applications and associated algorithms in a bit more detail.
+
+[00:00:17]
+For now, as I go over these examples, I want you to think about your role in making it right, as a developer, as an influencer, as a user of these systems. We just talked about algorithms that were trained using facial images for distinguishing criminals from non criminals and identifying one's sexual orientation.
+
+[00:00:38]
+Those examples though, were perpetuated by individual researchers, not companies. So let's look at a few examples from organizations that have deployed facial recognition applications in their products and services. A little while ago in 2010, a Taiwanese-American posted that when she and her brother were taking photos of themselves, smiling with their camera, a message kept flashing across the screen asking, did someone blink?
+
+[00:01:03]
+No one had. But when her brother posed with his eyes deliberately open unnaturally wide, the messages stopped. Fast-forward a few years later when a man of Asian descent reported that when using a New Zealand passport system, it indicated that the photo he had uploaded didn't meet their criteria because, quote, subject eyes were closed, unquote.
+
+[00:01:25]
+And one more example, in 2015, a Google Photos user tweeted that his Google Photo apps algorithm was labeling photos of him and his female friend as gorillas. Both of them identified as black. So we understand that software can be buggy, but to fix this error, what Google did was block the image labels gorilla, chimp, chimpanzee, and monkey.
+
+[00:01:47]
+So if you are say a zoologist or a primatologist, you might be out of a job if you depended on this app. So maybe this big company, which is a major player in developing AI technologies, were just not forward thinking enough to come up with a real solution, or just didn't care enough to put in the resources.
+
+[00:02:05]
+Or maybe the issue is the problem is just too hard to fix. I leave it up to you to form your own opinions. So let's look at a few examples related to natural language processing and voice recognition. In 2018, The Washington Post teamed up with two research groups to study how well Al voices systems performed with people having accents living in different parts of the US.
+
+[00:02:28]
+They discovered that the recognition rate was a bit worse for them. In some cases, speech from people with non native accents had 30% more inaccuracies in recognition. Earlier in 2016, a chat bot from Microsoft named Tay was deployed in the wild. Within a day, Twitter users had engaged Tay, who then learned her own form of racist tweets from them while providing her own improvised commentary.
+
+[00:02:54]
+Now mind you, a similar China-based chat bot was released by Microsoft a few years earlier, and over 600 million online users later, didn't the same problems. Now, I'll let your make your own judgments about the moral character of Twitter trolls, but the point is, if AI actively learns from the garbage we create, it's going to spew out that same garbage as truth.
+
+[00:03:17]
+Lastly, not to pick on any one company, but not only was it found that Google's automatic speech recognition didn't work as well with different dialects, but researchers also found that it didn't work as well with female voices. On average, there was a 30% difference between captioning words from female speakers versus male speakers.
+
+[00:03:36]
+Now, fast-forward a few years later when a research scientist discovered that when they typed, I am meeting an investor next week, their Gmail suggested the following question, do you want to meet him? Basically assuming that the gender of an investor was male. Google decided that they wanted to avoid offending people at all costs when they were predicting, in this case, the wrong gender.
+
+[00:04:00]
+And that's their decision, deploy the easiest solution possible to fix the problem, we're gonna pretend it doesn't exist. The issue is those kinds of solutions are just a band-aid. They only cover up what you can see and not the underlying festering wound. In 2016, public outrage was sparked when it was discovered that searching for three white teenagers on Google image search resulted mostly in images of happy people, whereas the search phrase three black teenagers offered an array of mug shots.
+
+[00:04:29]
+Google responded in kind by saying that its search engine only mirrors the availability and frequency of online content. A year earlier, another study was conducted supporting the claim that search engines reinforce social stereotypes. The research compared the gender distributions of search results associated with a given profession. They found that search results for doctors retrieved significantly more images of men, whereas a search for nurses provided significantly more images of women.
+
+[00:04:56]
+Of course, they also found that people rate search results higher when they are consistent with stereotypes for a career. So in essence, all the search engine was doing was exaggerating our own deep seated biases. Think about it, if you were trying to find an image of a nurse to put on a presentation and the search engine decided to show a host of men nurses first, what would you do?
+
+[00:05:18]
+Most of us would scroll down to the women nurses and click, thus signaling to the algorithm that the ordering is wrong. The moral of the story, some of the blame for algorithm misuse also resides in us. Amazon designed an experimental hiring tool using AI to recommend viable job candidates.
+
+[00:05:36]
+It later realized that its new system was not rating candidates for technical jobs in a gender neutral way. So they decided to scrap it. So how could this have happened? Well, if you train your neural network models on historical data, i.e., identifying patterns in resumes submitted to the company over a ten-year period, the algorithm, by default, is going to bias towards optimizing towards your current workforce demographics.
+
+[00:06:03]
+Lastly, and we'll get into this much more later, predictive policing, criminal recidivism, anything related to predictive algorithms and crime, these systems aren't really about predicting the future. They are really about reflecting decisions made in the past. Considered the wave of the future, some say these systems wouldn't just reinforce historical bias, but will further amplify these biases.
+
+[00:06:25]
+And there's no telling how far it could go. Predicting whether you'll cheat an exam, for instance, and punishing you before it happens.
+

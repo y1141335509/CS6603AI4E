@@ -1,0 +1,181 @@
+data,company name,category,
+- Uber: Ride-Sharing/Transportation,Uber,Ride-Sharing/Transportation,Transportation and Logistics
+- Hearts & Science: Marketing and Advertising,Hearts & Science,Marketing and Advertising,Marketing and Advertising
+- Adobe: Software/Design Tools,Adobe,Software/Design Tools,Technology
+"- Uniagency: (Insufficient data, possibly Marketing/Advertising)",Uniagency,Marketing and Advertising,Marketing and Advertising
+- DAN Intel Global: Digital Marketing/Advertising,DAN Intel Global,Digital Marketing/Advertising,Marketing and Advertising
+- PayPal: Financial Services,PayPal,Financial Services,Finance
+- Hong Kong Zoom Interactive Network Marketing Technology Limited: Digital Marketing/Technology,Hong Kong Zoom Interactive Network Marketing Technology Limited,Digital Marketing/Technology,Technology
+- DataCamp: E-Learning/Education,DataCamp,E-Learning/Education,Education
+- Bluefocus: Marketing and Advertising,Bluefocus,Marketing and Advertising,Marketing and Advertising
+- Performics Test Page: Marketing and Advertising,Performics Test Page,Marketing and Advertising,Marketing and Advertising
+- Udemy: E-Learning/Education,Udemy,E-Learning/Education,Education
+- Meetsocial HK Digital Marketing Co.: Digital Marketing/Advertising,Meetsocial HK Digital Marketing Co.,Digital Marketing/Advertising,Marketing and Advertising
+- Sephora: Retail/Beauty,Sephora,Retail/Beauty,Retail
+"- Block Party: (Insufficient data, possibly Event Planning)",Block Party,Marketing and Advertising,Marketing and Advertising
+- 360i: Digital Marketing/Advertising,360i,Digital Marketing/Advertising,Marketing and Advertising
+- Atlassian: Software/Development Tools,Atlassian,Software/Development Tools,Technology
+- DentsuX North America - LVMH: Marketing and Advertising,DentsuX North America - LVMH,Marketing and Advertising,Marketing and Advertising
+- DoorDash: Food Delivery/Logistics,DoorDash,Food Delivery/Logistics,Transportation and Logistics
+- Nvidia: Technology/Semiconductors,Nvidia,Technology/Semiconductors,Technology
+- Betterment: Financial Services/Investment,Betterment,Financial Services/Investment,Finance
+- FedEx: Logistics/Courier Services,FedEx,Logistics/Courier Services,Transportation and Logistics
+- IProspect NY: Marketing and Advertising,IProspect NY,Marketing and Advertising,Marketing and Advertising
+- Tea Dealers: Retail/Tea Sales,Tea Dealers,Retail/Tea Sales,Retail
+- Havas Argentina: Marketing and Advertising,Havas Argentina,Marketing and Advertising,Marketing and Advertising
+- UM Australia: Marketing and Advertising,UM Australia,Marketing and Advertising,Marketing and Advertising
+"- Faraday: (Insufficient data, possibly Technology/Electronics)",Faraday,Technology/Audio Analytics,Technology
+- Udacity India: E-Learning/Education,Udacity India,E-Learning/Education,Education
+- Amanotes Pte Ltd: Music Tech,Amanotes Pte Ltd,Music Tech,Technology
+- Instacart: Grocery Delivery/Logistics,Instacart,Grocery Delivery/Logistics,Transportation and Logistics
+- Toptal: Talent Marketplace/Software Development,Toptal,Talent Marketplace/Software Development,Technology
+- Evernote: Software/Productivity Tools,Evernote,Software/Productivity Tools,Technology
+- Esurance: Insurance,Esurance,Insurance,Finance
+- Wavemaker US: Marketing and Advertising,Wavemaker US,Marketing and Advertising,Marketing and Advertising
+- Miniclip: Gaming/Entertainment,Miniclip,Gaming/Entertainment,Entertainment
+- Mediabrands France: Marketing and Advertising,Mediabrands France,Marketing and Advertising,Marketing and Advertising
+- Shea Homes: Real Estate/Housing,Shea Homes,Real Estate/Housing,Real Estate
+- Drive with Lyft: Ride-Sharing/Transportation,Drive with Lyft,Ride-Sharing/Transportation,Transportation and Logistics
+- Microsoft Customer Insights Center: Technology/Software,Microsoft Customer Insights Center,Technology/Software,Technology
+- Drury Hotels: Hospitality/Hotels,Drury Hotels,Hospitality/Hotels,Transportation and Logistics
+- Springboard: E-Learning/Education,Springboard,E-Learning/Education,Education
+"- Smartnews International, Inc.: Media/News","Smartnews International, Inc.",Media/News,Media
+- Lam Market 1: Retail/Grocery,Lam Market 1,Retail/Grocery,Retail
+- PMG: Marketing and Advertising,PMG,Marketing and Advertising,Marketing and Advertising
+- Dice: Job Search/Recruitment,Dice,Job Search/Recruitment,Marketing and Advertising
+- MATLAB: Software/Scientific Computing,MATLAB,Software/Scientific Computing,Technology
+- CNBC: Media/News,CNBC,Media/News,Media
+- Infinite Agency-GW: Marketing and Advertising,Infinite Agency-GW,Marketing and Advertising,Marketing and Advertising
+- Oportun: Financial Services,Oportun,Financial Services,Finance
+- DNA Seattle: Marketing and Advertising,DNA Seattle,Marketing and Advertising,Marketing and Advertising
+- Coinbase: Financial Services/Cryptocurrency,Coinbase,Financial Services/Cryptocurrency,Finance
+- Yamibuy: E-commerce/Retail,Yamibuy,E-commerce/Retail,Retail
+- Music City Hotel: Hospitality/Hotels,Music City Hotel,Hospitality/Hotels,Transportation and Logistics
+- 9th Wonder: Marketing and Advertising,9th Wonder,Marketing and Advertising,Marketing and Advertising
+- Hilton Grand Vacations: Hospitality/Hotels,Hilton Grand Vacations,Hospitality/Hotels,Transportation and Logistics
+- Reprise Digital ES: Marketing and Advertising,Reprise Digital ES,Marketing and Advertising,Marketing and Advertising
+- MARVELOUS: Entertainment/Gaming,MARVELOUS,Entertainment/Gaming,Entertainment
+- Universal Mccann: Marketing and Advertising,Universal Mccann,Marketing and Advertising,Marketing and Advertising
+- Heineken USA: Social Media: Beverage/Alcohol,Heineken USA,Social Media,Media
+- Iron Store: Retail/Hardware,Iron Store,Retail/Hardware,Retail
+- Illinois Lottery: Gambling/Lottery,Illinois Lottery,Gambling/Lottery,Entertainment
+- The Sandbox: Gaming/Entertainment,The Sandbox,Gaming/Entertainment,Entertainment
+- DSPolitical: Marketing/Political Advertising,DSPolitical,Marketing/Political Advertising,Marketing and Advertising
+- Scheels: Retail/Sports Equipment,Scheels,Retail/Sports Equipment,Retail
+- hims: Health/Men's Health,hims,Health/Men's Health,Marketing and Advertising
+- Figma: Software/Design Tools,Figma,Software/Design Tools,Technology
+- Wise: Financial Services/International Money Transfer,Wise,Financial Services/International Money Transfer,Finance
+- Critical Mass: Marketing and Advertising,Critical Mass,Marketing and Advertising,Marketing and Advertising
+- Reprise Poland: Marketing and Advertising,Reprise Poland,Marketing and Advertising,Marketing and Advertising
+- Notion: Software/Productivity Tools,Notion,Software/Productivity Tools,Technology
+- Alibaba advertising: E-commerce/Advertising,Alibaba advertising,E-commerce/Advertising,E-commerce
+- DealerX: Marketing and Advertising,DealerX,Marketing and Advertising,Marketing and Advertising
+- Resonate: Marketing and Advertising,Resonate,Marketing and Advertising,Marketing and Advertising
+- Initiative: Marketing and Advertising,Initiative,Marketing and Advertising,Marketing and Advertising
+- Universal McCann: Marketing and Advertising,Universal McCann,Marketing and Advertising,Marketing and Advertising
+- PenFed: Financial Services/Credit Union,PenFed,Financial Services/Credit Union,Finance
+- Quora: Social Media/Community Questions,Quora,Social Media/Community Questions,Media
+- Mediabrands Sweden: Marketing and Advertising,Mediabrands Sweden,Marketing and Advertising,Marketing and Advertising
+- Gupta Media: Marketing and Advertising,Gupta Media,Marketing and Advertising,Marketing and Advertising
+- AngelList: Investment/Crowdfunding,AngelList,Investment/Crowdfunding,Finance
+- NBC Sports: Media/Sports Broadcasting,NBC Sports,Media/Sports Broadcasting,Media
+- 223 - Cubocc: Marketing and Advertising,223 - Cubocc,Marketing and Advertising,Marketing and Advertising
+- AdVictory: Marketing and Advertising,AdVictory,Marketing and Advertising,Marketing and Advertising
+- Popsugar: Media/Lifestyle,Popsugar,Media/Lifestyle,Media
+- Matterkind: Marketing and Advertising,Matterkind,Marketing and Advertising,Marketing and Advertising
+- MGID: Advertising/Content Marketing,MGID,Advertising/Content Marketing,Marketing and Advertising
+- Microsoft Edge: Software/Web Browser,Microsoft Edge,Software/Web Browser,Technology
+- Baskin Robbins: Food/Ice Cream,Baskin Robbins,Food/Ice Cream,Retail
+- The World Gaming: Gaming/Entertainment,The World Gaming,Gaming/Entertainment,Entertainment
+- Veritonic: Technology/Audio Analytics,Veritonic,Technology/Audio Analytics,Technology
+- Unilever: Consumer Goods,Unilever,Consumer Goods,Retail
+- Essence: Marketing and Advertising,Essence,Marketing and Advertising,Marketing and Advertising
+- Amica Mutual Insurance Co.: Insurance,Amica Mutual Insurance Co.,Insurance,Finance
+- Cloudflare: Technology/Web Security,Cloudflare,Technology/Web Security,Technology
+- Jump Ramp: Gaming/Entertainment,Jump Ramp,Gaming/Entertainment,Entertainment
+- The Motley Fool: Financial Services/Investment Advice,The Motley Fool,Financial Services/Investment Advice,Finance
+- EMX: Advertising/Ad Exchange,EMX,Advertising/Ad Exchange,Marketing and Advertising
+- Y8: Gaming/Entertainment,Y8,Gaming/Entertainment,Entertainment
+- Fluent: Marketing and Advertising,Fluent,Marketing and Advertising,Marketing and Advertising
+- OLX: E-commerce/Classified Ads,OLX,E-commerce/Classified Ads,E-commerce
+- Vungle: Marketing and Advertising,Vungle,Marketing and Advertising,Marketing and Advertising
+- Autodesk: Software/Design Tools,Autodesk,Software/Design Tools,Technology
+- Gucci: Retail/Fashion,Gucci,Retail/Fashion,Retail
+- Reddit: Social Media/Community Discussion,Reddit,Social Media/Community Discussion,Media
+- Sitel Group: Customer Service/Outsourcing,Sitel Group,Customer Service/Outsourcing,Marketing and Advertising
+- Centerfield Media: Marketing and Advertising,Centerfield Media,Marketing and Advertising,Marketing and Advertising
+- Oatly: Food/Beverage,Oatly,Food/Beverage,Retail
+- Drive with Via: Ride-Sharing/Transportation,Drive with Via,Ride-Sharing/Transportation,Transportation and Logistics
+- Bumrungrad: Healthcare/Hospital,Bumrungrad,Healthcare/Hospital,Transportation and Logistics
+- Mailchimp: Marketing and Advertising,Mailchimp,Marketing and Advertising,Marketing and Advertising
+- Nat Geo TV: Media/Entertainment,Nat Geo TV,Media/Entertainment,Entertainment
+- GoDaddy: Technology/Web Hosting,GoDaddy,Technology/Web Hosting,Technology
+- AdUp Technology: Marketing and Advertising,AdUp Technology,Marketing and Advertising,Marketing and Advertising
+- Michael Kors: Retail/Fashion,Michael Kors,Retail/Fashion,Retail
+- Factory Direct Craft: Retail/Crafts,Factory Direct Craft,Retail/Crafts,Retail
+- Moxie: Marketing and Advertising,Moxie,Marketing and Advertising,Marketing and Advertising
+- Quantcast: Marketing and Advertising,Quantcast,Marketing and Advertising,Marketing and Advertising
+- Tetra Pak: Packaging/Food Processing,Tetra Pak,Packaging/Food Processing,Transportation and Logistics
+- USA Network: Media/Entertainment,USA Network,Media/Entertainment,Entertainment
+- Roku: Technology/Streaming Devices,Roku,Technology/Streaming Devices,Technology
+- Disney+: Media/Streaming Services,Disney+,Media/Streaming Services,Media
+- Kameleoon: Technology/Conversion Rate Optimization,Kameleoon,Technology/Conversion Rate Optimization,Technology
+- Facebook: Social Media/Advertising,Facebook,Social Media/Advertising,Media
+- American Express: Financial Services/Credit Cards,American Express,Financial Services/Credit Cards,Finance
+- Bridgestone: Automotive/Tires,Bridgestone,Automotive/Tires,Transportation and Logistics
+- Day Translations: Professional Services/Translation,Day Translations,Professional Services/Translation,Technology
+- Sojern: Marketing and Advertising,Sojern,Marketing and Advertising,Marketing and Advertising
+- Caesars Entertainment: Hospitality/Casino,Caesars Entertainment,Hospitality/Casino,Transportation and Logistics
+- Fiverr: Talent Marketplace/Freelancing,Fiverr,Talent Marketplace/Freelancing,Marketing and Advertising
+- Adobe Audience Manager: Marketing and Advertising,Adobe Audience Manager,Marketing and Advertising,Marketing and Advertising
+- StubHub: E-commerce/Ticket Sales,StubHub,E-commerce/Ticket Sales,E-commerce
+- Webtoon: Media/Web Comics,Webtoon,Media/Web Comics,Media
+- Yelp: Social Media/Reviews,Yelp,Social Media/Reviews,Media
+- Pollfish: Marketing and Advertising,Pollfish,Marketing and Advertising,Marketing and Advertising
+- Hopper: Travel/Flight Booking,Hopper,Travel/Flight Booking,Transportation and Logistics
+- Hotels.com: Hospitality/Hotel Booking,Hotels.com,Hospitality/Hotel Booking,Transportation and Logistics
+- Linkedin: Social Media/Professional Networking,Linkedin,Social Media/Professional Networking,Media
+- Tripadvisor: Social Media/Travel Reviews,Tripadvisor,Social Media/Travel Reviews,Media
+- Autotrader: Automotive/Online Marketplace,Autotrader,Automotive/Online Marketplace,Marketing and Advertising
+- Target: Retail/General Merchandise,Target,Retail/General Merchandise,Retail
+- Roblox: Gaming/Entertainment,Roblox,Gaming/Entertainment,Entertainment
+- eBay: E-commerce/Retail,eBay,E-commerce/Retail,E-commerce
+- Expedia: Travel/Hotel Booking,Expedia,Travel/Hotel Booking,Transportation and Logistics
+- ZipRecruiter: Job Search/Recruitment,ZipRecruiter,Job Search/Recruitment,Marketing and Advertising
+- Chime: Financial Services/Banking,Chime,Financial Services/Banking,Finance
+- Booking.com: Hospitality/Hotel Booking,Booking.com,Hospitality/Hotel Booking,Transportation and Logistics
+- FTX US: Financial Services/Cryptocurrency,FTX US,Financial Services/Cryptocurrency,Finance
+- FTX: Financial Services/Cryptocurrency,FTX,Financial Services/Cryptocurrency,Finance
+- The New York Times: Media/News,The New York Times,Media/News,Media
+- Microsoft: Technology/Software,Microsoft,Technology/Software,Technology
+- Care.com: Online Marketplace/Care Services,Care.com,Online Marketplace/Care Services,Marketing and Advertising
+- Stash: Financial Services/Investment,Stash,Financial Services/Investment,Finance
+- Avast: Technology/Antivirus Software,Avast,Technology/Antivirus Software,Technology
+- NortonLifeLock: Technology/Security Software,NortonLifeLock,Technology/Security Software,Technology
+- Disney: Media/Entertainment,Disney,Media/Entertainment,Media
+- Playstation: Gaming/Entertainment,Playstation,Gaming/Entertainment,Entertainment
+- Amazon: E-commerce/Retail,Amazon,E-commerce/Retail,E-commerce
+- Hulu: Media/Streaming Services,Hulu,Media/Streaming Services,Media
+- Grammarly: Software/Writing Tools,Grammarly,Software/Writing Tools,Technology
+- Robinhood: Financial Services/Stock Trading,Robinhood,Financial Services/Stock Trading,Finance
+- Netflix: Media/Streaming Services,Netflix,Media/Streaming Services,Media
+- Drizly: E-commerce/Alcohol Delivery,Drizly,E-commerce/Alcohol Delivery,E-commerce
+- Snapchat: Social Media/Advertising,Snapchat,Social Media/Advertising,Media
+- Dropbox: Software/Cloud Storage,Dropbox,Software/Cloud Storage,Technology
+- BlockFi: Financial Services/Cryptocurrency,BlockFi,Financial Services/Cryptocurrency,Finance
+- Indeed: Job Search/Recruitment,Indeed,Job Search/Recruitment,Media
+- Paramount+: Media/Streaming Services,Paramount+,Media/Streaming Services,Media
+- Twitter: Social Media/Advertising,Twitter,Social Media/Advertising,Media
+- Walmart: Retail/General Merchandise,Walmart,Retail/General Merchandise,Retail
+- Zillow: Real Estate/Online Marketplace,Zillow,Real Estate/Online Marketplace,Real Estate
+- Zelle: Financial Services/Money Transfer,Zelle,Financial Services/Money Transfer,Finance
+- Apple: Technology/Electronics,Apple,Technology/Electronics,Technology
+- Spotify: Media/Music Streaming,Spotify,Media/Music Streaming,Media
+- Aspiration: Financial Services/Banking,Aspiration,Financial Services/Banking,Finance
+- HP: Technology/Electronics,HP,Technology/Electronics,Technology
+- Calm: Health and Wellness/Meditation,Calm,Health and Wellness/Meditation,Finance
+- Google: Technology/Search Engine,Google,Technology/Search Engine,Technology
+- Swagbucks: Online Rewards/Cashback,Swagbucks,Online Rewards/Cashback,Finance
+- Wayfair: E-commerce/Furniture,Wayfair,E-commerce/Furniture,E-commerce
+- Zoom: Technology/Video Conferencing,Zoom,Technology/Video Conferencing,Technology
+- Venmo: Financial Services/Money Transfer,Venmo,Financial Services/Money Transfer,Finance

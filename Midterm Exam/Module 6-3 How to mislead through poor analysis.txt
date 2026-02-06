@@ -1,0 +1,42 @@
+[00:00:01]
+>> Poor analysis can also be used to mislead. Analyzing data involves the process of gathering, modelling, and transforming data with the goal of highlighting useful information, suggesting conclusions, and supporting decision making. As developers we should use data analysis tools to determine what data should be used to train our algorithms.
+
+[00:00:25]
+Unfortunately, a lot of us like to throw all data at our algorithms and hope that our algorithms are smart enough to distinguish between what is useful and what's not. Alas, this practice of throwing data and seeing what sticks also helps to magnify the biases present in the decision making processes of our algorithms.
+
+[00:00:46]
+Take for example, these two graphs. If I wanted to provide an analysis of the data that is supported the opinion that unemployment rates are fairly steady. I would show the graph on the left. If on the other hand, I wanted to show that based on new regulations established under my political tenure, that unemployment rates had drastically dropped.
+
+[00:01:08]
+I will show the analysis on the right. Believe or not, both show the same data value. Can you identify which one is being used to mislead? If you guessed the one on the right is misleading, you would be correct. The x-axis should include zero. But there is no zero.
+
+[00:01:24]
+In this case, by removing the zero crossing point, I can graphically warp the relationship between the lowest and highest employment values, to show a larger difference between these values. A larger difference equates to a larger drop in unemployment rates, same data, different analysis. Here is another example of misleading statistics.
+
+[00:01:46]
+Let's expand on the real process of determining the unemployment rate in the United States. In this case the Department of Labour surveys a number of households. And each house is asked a series of question. For this example, let's assume 60,000 households are sampled from the population. The questions asked are, are you currently working?
+
+[00:02:08]
+If you answer yes, you are added to the count of those that are employed, ie the labor force. If your answer is no, you're then asked, Have you looked for a job in the past 30 days? If you answered yes to that question. You are added to the count of those that are unemployed.
+
+[00:02:28]
+If you answer no, you're considered not in the labor force and are further ignore. Unemployment rate is then computed as those that are unemployed divided by those in the labor force. Now mind you, those that are discounted are not included in this room. In an equivalent manner, the Department of Labor also surveys a sampling of businesses, ie establishments.
+
+[00:02:54]
+Let's assume 400000 businesses are samples from the population. These businesses are asked one question. How many employees are currently on your payroll? Wait, are you as confused as I am? Is that the same data that the household survey collected? Remember, households are asked, are you working? Businesses are asked how many employees.
+
+[00:03:18]
+I spy a statistical mismatch. So here's a few differences. The household survey includes agriculture. Agricultural workers, self employed workers, and private household workers. The establishment survey does not. The household survey counts people on unpaid leave as employed, the establishment survey does not. The household survey only counts people over the age of 16, the establishment survey is not limited by age.
+
+[00:03:49]
+The establishment survey will often times double count jobs. For example, if an employee quits one job and is employed at another in the same payroll period, or if an employee works for two companies at the same time. And of course, the household survey does not count those that are no longer looking for a job after 30 days.
+
+[00:04:10]
+So let's see what happens when you have BS, bad statistics. In the graph on the left, you might notice that the results from the two surveys track each other amazingly well. But there are some noticeable differences in certain years. In the graph on the right, however, we note that the establishment survey is subject to fairly large revisions.
+
+[00:04:31]
+Basically revisions are computed based on the preliminary estimates from the surveys, minus current estimates based on payroll. In some years has been close to a 1500 thousand that is 1.5 million. Different than the calculation. I don't know about you, but that seems like a large difference. So, let's think about this.
+
+[00:04:54]
+If we aren't careful, data analysis could mislead by miscalculating trends resulting in misleading algorithms based on those trends.
+

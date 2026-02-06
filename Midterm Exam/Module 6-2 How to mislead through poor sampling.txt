@@ -1,0 +1,15 @@
+[00:00:00]
+>> Let's first begin with some simple definitions. In order to analyze and interpret data, we must first collect it. The data that is collected is known as a sample. That sample is collected from a population. For example, say we want to analyze the change in the interest level of high school students that might be interested in computing.
+
+[00:00:22]
+In this case, our population might include all high school students located in the United States. Since we couldn't possibly send surveys out to all high school students located in the US, our sample in this case might include high school seniors living in a high-income area in Georgia that graduated over the last ten years.
+
+[00:00:43]
+Now, you can see how this sampling scheme could lead to misleading statistics. For example, I could say there has been 500% increase in the interest level of high school students that are interested in computing year after year. I could show the stats and show graphs and have an article published about this in The New York Times.
+
+[00:01:03]
+And yes, it might be true. But if I were to make this claim and state that these results were representative of all high school students, all high school seniors, all high school seniors in the US, or even all high school seniors in Georgia, this would be called biased sampling.
+
+[00:01:23]
+Remember, I only sampled high school seniors living in a high-income area in Georgia that graduated over the last ten years. Unfortunately, most analysis does not provide a deep enough level of specifics on the sample population. And thus, the resulting stats could easily be used to lie, cheat, manipulate, or mislead the general public.
+

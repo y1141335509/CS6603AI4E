@@ -1,0 +1,41 @@
+age_bin,custody_status,0
+"(0, 20]",Awaiting Booking,2
+"(0, 20]",Booked - Awaiting Trial,22
+"(0, 20]",Booked - No Charges Filed,4
+"(0, 20]",In Transit,1
+"(0, 20]",Other,6
+"(0, 20]",Out to Court,0
+"(0, 20]",Process of Arrest,150
+"(0, 20]",Sentenced,29
+"(20, 40]",Awaiting Booking,40
+"(20, 40]",Booked - Awaiting Trial,359
+"(20, 40]",Booked - No Charges Filed,79
+"(20, 40]",In Transit,21
+"(20, 40]",Other,90
+"(20, 40]",Out to Court,5
+"(20, 40]",Process of Arrest,971
+"(20, 40]",Sentenced,813
+"(40, 60]",Awaiting Booking,46
+"(40, 60]",Booked - Awaiting Trial,511
+"(40, 60]",Booked - No Charges Filed,107
+"(40, 60]",In Transit,7
+"(40, 60]",Other,58
+"(40, 60]",Out to Court,7
+"(40, 60]",Process of Arrest,438
+"(40, 60]",Sentenced,2714
+"(60, 80]",Awaiting Booking,8
+"(60, 80]",Booked - Awaiting Trial,125
+"(60, 80]",Booked - No Charges Filed,13
+"(60, 80]",In Transit,4
+"(60, 80]",Other,37
+"(60, 80]",Out to Court,2
+"(60, 80]",Process of Arrest,38
+"(60, 80]",Sentenced,1482
+"(80, 100]",Awaiting Booking,1
+"(80, 100]",Booked - Awaiting Trial,14
+"(80, 100]",Booked - No Charges Filed,0
+"(80, 100]",In Transit,0
+"(80, 100]",Other,7
+"(80, 100]",Out to Court,0
+"(80, 100]",Process of Arrest,4
+"(80, 100]",Sentenced,157

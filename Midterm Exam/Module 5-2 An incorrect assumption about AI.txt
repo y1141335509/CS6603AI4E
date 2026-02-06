@@ -1,0 +1,27 @@
+[00:00:00]
+>> This leads to an incorrect assumption that many have. Discrimination leading to unfair treatment is prohibited on the basis of membership in a protected class group. Laws and regulations protect us from this unfair treatment. People are implicitly biased, which could lead to discrimination and unfair treatment. And thus, given that we have biases, these human biases, there is a thought should be replaced by algorithms that make unbiased decisions.
+
+[00:00:33]
+After all, algorithms don't have all the societal influence that we grew up with, that we currently live with, influencing their decisions. This is a fallacy, so in an earlier module, we get a few examples where algorithms do not do so well in outputting unbiased results. Here's another example that again underscores this misconception.
+
+[00:00:56]
+COMPAS, which will we discuss in much more detail later on in this course, is a predictive model currently used in the US criminal justice system. It analyzes the risk of a convicted criminal and reoffending, an assessment by pro publica highlighted that the prediction accuracy of the algorithm for black and white defendants was 62%.
+
+[00:01:18]
+But if you went a little deeper, you'll find that there were differences in this accuracy value based on race, which as you may remember is a protected class. It was discovered among other things that black low risk offenders were nearly twice as likely to be labelled as high risk offenders when compared to their counterpart.
+
+[00:01:40]
+Whereas, white high risk offenders were twice as likely to be labeled as low risk offenders when compared to their counterparts. In another example with respect to search engines, it was found that when researchers looked at the top 100 image search results for 45 different jobs, the gender breakdown of some of these results, do not correspond to the breakdown found from the Bureau of Labor Statistics for each job.
+
+[00:02:07]
+For example, when examining results for CEO in Google images, it was found 11% of the images were female identifiable, whereas in the US, 27% of CEOs are female. When examining the telemarketers job class, 36% of the images were male identifiable, whereas in the US, 50% of telemarketers are male.
+
+[00:02:33]
+And finally, when examining results for bartender 23% were male identifiable, whereas in the US, 60% of bartenders identify as female, according to the Bureau of Labor Statistics. This is just another example of how algorithms can and do continue to reinforce our societal stereotypes. In some cases, they are and continue to be just as imperfect as us, you can read the link article later.
+
+[00:03:04]
+But in another study, researchers demonstrated that females were showed less ads for high paying jobs on job related websites than males. They were able to do this comparison by changing the gender label associated with their profile. Remember all of that data that's collected about you, take a few minutes to find out what your profile says about you, by navigating to adsettings.google.com.
+
+[00:03:29]
+Here's a snapshot of mine when I click on my associated gender. Notice that it says, this is an estimation of your gender based on your activity while you were signed into Google. What that means, given that I did not provide my gender when I set up my profile, I very rarely do, it figured out what binary gender category I belong to.
+

@@ -1,0 +1,9 @@
+[00:00:00]
+>> In this lesson, we will talk about data. So let's start with a real world example of how data management went wrong. In the last lesson, I mentioned for ethical issues dealing with data, one of those issues, concerns property. With all the data that's uploaded to the cloud, to services and collected by our devices, who actually owns that data?
+
+[00:00:25]
+And who controls access to the data, or the decisions made with our software algorithms when using that data? In this video, you'll hear about a major data scandal, that has been described as a seminal moment in our understanding of personal data and ownership. In fact, this scandal resulted in the subject of tighter regulations around technology companies use of personal data, and now a major hot topic.
+
+[00:00:53]
+After watching this video, follow this link to watch.
+

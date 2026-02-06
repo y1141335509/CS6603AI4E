@@ -1,0 +1,42 @@
+[00:00:00]
+>> There are many sources of bias that impact algorithm outcomes. Both the data input side, as well as the processing side. Data that is fed into algorithms for training purposes can be incomplete, incorrect or outdated. Data can also be, poorly selected, such that it does not represent the full diversity of human characteristics.
+
+[00:00:24]
+It can also be selected such that it perpetuates and promotes historical biases. The algorithm was trained on this data can then perpetuate the biases found in the data by learning from it perfectly. And unfortunately, many of us forget that machine learning algorithms are really good at finding correlations, which is not the same as causation.
+
+[00:00:49]
+We'll go more in depth on this concept of causation versus correlation in a later module, but basically correlation between two events, simply indicates that a relationship exists. Whereas causation is more specific and says that one event actually causes the other. For example, Georgia Tech students get pretty nice salary offers after graduation.
+
+[00:01:11]
+An algorithm trained on data from salary offers, may two different college graduates could just learn that going to Georgia Tech means you will get a higher salary on average. And actuality a causal relation does not exist. Most students for example, admitted to Georgia Tech are ambitious, intelligent and comfortable with technology.
+
+[00:01:33]
+Technology serving people, typically earn much higher salaries than the average person. Hence, if these highly intelligent students did not study at Georgia Tech, which of course would make no sense, they still might earn more than the average salary if they graduated from a different college. In other words, there may be additional factors that lead to the higher salaries.
+
+[00:01:57]
+Georgia Tech does not cause higher salaries, that it might be a factor in influencing. Other sources of bias that can be introduced, are in the data collection process. Do we have sufficient representation in terms of demographics, geography behavioral or temporal attributes. For example, is data only collected from the US or does it include other regions, such as China or India?
+
+[00:02:25]
+Do we collect data to measure health outcomes, for example, at 7 AM, when people are relaxed or 7 PM, after a stressful day at work? Measurements associated with data. What did we choose to measure? And how do we measure? For example, does the data that measures gender identity, use a binary attribute?
+
+[00:02:46]
+How do we measure vague attributes such as happiness or satisfaction and finally. How do we account for pre existing biases in the data, such as the gender roles images, which we mentioned earlier. Are the racial stereotypes in language, which we'll discuss a bit later. Other biases that can be present in data sets include unintentional biases, such as having limited and coarse features available.
+
+[00:03:12]
+There might be sample size disparities between groups of people. For example, the algorithm might not have a sufficient amount of data available that is associated with historically disadvantaged groups. Skewed samples such as having larger populations of 25 to 40 year olds versus older adults. Tainted examples and features that act as proxies.
+
+[00:03:35]
+There are also intentional data biases derived from conscious prejudice, such as intentionally withholding data from being fed into the algorithm. But we will not focus on that in this course. The problem with bias though is that given all of the protected classes we discussed before, it's difficult to identify which specific group the algorithm might biased against.
+
+[00:03:58]
+If we know the protected class to which each person belongs, we could do things like compute the differences and outcomes between different groups. Of course if a person belongs to more than one protected class, which is highly likely. These differences might be almost undetectable. Also what happens if there is conflict between the outcomes associated with different protected classes?
+
+[00:04:22]
+Should age have a priority, veteran status? Resolving those conflicts will typically be based on how the developer views the problem which also introduces bias. There's also a tight connection between bias and privacy. Finding out if bias exists, sometimes requires inferring attributes that correlate with identification of a protected class.
+
+[00:04:47]
+The law regulates against this. Let's take for example, using age to make decisions. To determine if an algorithm has biases with respect to age, it would in theory have to find an attribute that correlates with age since that specific attribute cannot be used in the decision making process.
+
+[00:05:06]
+This means that what the algorithm needs to do, is similar nature to reconstructing personal data from a privacy scrub data set. And yes, we don't want algorithms to be bias. But we also don't want algorithms to have the power to reconstruct our profiles, if we haven't voluntarily provided the information to do so.
+

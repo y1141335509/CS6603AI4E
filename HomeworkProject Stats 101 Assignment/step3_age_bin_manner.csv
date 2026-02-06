@@ -1,0 +1,41 @@
+age_bin,manner_of_death_grouped,0
+"(0, 20]",Accidental,21
+"(0, 20]",Cannot be Determined,6
+"(0, 20]",Execution,0
+"(0, 20]",Homicide,128
+"(0, 20]",Natural,14
+"(0, 20]",Other,2
+"(0, 20]",Pending Investigation,16
+"(0, 20]",Suicide,27
+"(20, 40]",Accidental,344
+"(20, 40]",Cannot be Determined,55
+"(20, 40]",Execution,0
+"(20, 40]",Homicide,898
+"(20, 40]",Natural,471
+"(20, 40]",Other,15
+"(20, 40]",Pending Investigation,116
+"(20, 40]",Suicide,479
+"(40, 60]",Accidental,286
+"(40, 60]",Cannot be Determined,45
+"(40, 60]",Execution,1
+"(40, 60]",Homicide,421
+"(40, 60]",Natural,2723
+"(40, 60]",Other,9
+"(40, 60]",Pending Investigation,88
+"(40, 60]",Suicide,315
+"(60, 80]",Accidental,30
+"(60, 80]",Cannot be Determined,8
+"(60, 80]",Execution,0
+"(60, 80]",Homicide,53
+"(60, 80]",Natural,1552
+"(60, 80]",Other,2
+"(60, 80]",Pending Investigation,29
+"(60, 80]",Suicide,35
+"(80, 100]",Accidental,2
+"(80, 100]",Cannot be Determined,1
+"(80, 100]",Execution,0
+"(80, 100]",Homicide,4
+"(80, 100]",Natural,175
+"(80, 100]",Other,0
+"(80, 100]",Pending Investigation,1
+"(80, 100]",Suicide,0

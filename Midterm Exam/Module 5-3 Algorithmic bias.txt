@@ -1,0 +1,21 @@
+[00:00:00]
+>> So why should we care that algorithms might also have biases? The problem is algorithmic bias, even more so than human bias can lead to a self perpetuating truth. As an example, it was rumored that Amazon had a secret recruiting tool that they scraped because they realized the female candidates were not being rated the same as male candidates for technical jobs.
+
+[00:00:25]
+How could this possibly happen? Imagine that Amazon's AI tool trained on previous applicants over the last 10 years. And it observed patterns in those that had applied, those that had been hired, and those that stayed on a job for at least two years. The algorithm might then be able to learn how to optimally select the best candidate out of a bunch of resumes.
+
+[00:00:49]
+The problem is, if we look at the 10 year history of hiring practices, we are also training on 10 years of historical biases in those hiring practices, and it then becomes a self-fulfilling prophecy. Example, Sam, a recent CS graduate who didn't fit the historical bias profile because he didn't graduate from Tech, does not get a job interview does not get a job and thus does not get the job experience.
+
+[00:01:17]
+As Sam grows older, Sam's deviation from the ideal profile will grow larger and larger. Eventually, Sam will be unemployable for any type of technical job. Although CM might have learned a great deal as a CS student, and could have been a great candidate, Sam does not fit the profile.
+
+[00:01:37]
+So the algorithm does not recognize that. Unfortunately, this kind of spiral occurs in other applications, such as credit scoring, and yes, college admissions as well. The other thing about algorithms is that they are black boxes, i.e there's an inability for the general public to see inside them and understand how they arrived at a decision.
+
+[00:02:03]
+And since algorithms are considered a company's trade secret, they lack sufficient limits and oversight. In contrast to other intellectual property laws like copyrights and patents. Trade secret law has minimum requirements, no formal application process and encourages companies not to disclose information in this regard, since regulators can't typically demand that companies disclose the inner works of their algorithms, as trade secrets, algorithms can easily undermine public good.
+
+[00:02:36]
+Bias within algorithms therefore becomes obscured, and biased mitigation becomes difficult.
+

@@ -1,0 +1,36 @@
+[00:00:01]
+>> Let's talk about data management practices. With all this data being collected about us, extracted from our online activities, from the devices we wear, from our interactions with our mobile apps, and even those crazy texts we receive from strange unknown numbers in the middle of the night that we respond to with, who is that?
+
+[00:00:24]
+Who gets to own that data? Who actually owns our data? That's the question. We've been using the cloud for a while. As of 2019, there were 2 billion active users on Facebook. That means more than a quarter of the world 7 billion humans are active on Facebook. Instagram, now owned by Facebook, has over 600 million instagramers.
+
+[00:00:49]
+Each day 95 million photos and videos are shared on Instagram, and 100 million people use the Instagram stories feature daily. We've been enjoying connecting and sharing with others from anywhere on any device, almost unlimited storage, high reliable service, mostly free of charge. Well, so why should we care?
+
+[00:01:18]
+Why is it important to understand this concept of data ownership? What's the catch? Let's go through a few thought exercises. How many of you still drive to the airport, and park your car in one of those lots, either at the airport or nearby? When you return to your car, do you expect it'll still be there?
+
+[00:01:38]
+Well, as long as you don't have any unpaid parking tickets, do you expect to have had someone borrow it and return it without any gas? No, probably not. For those of you who exercise, which most healthy adults should be doing according to the Department of Health and Human Services, how many of you go to the gym?
+
+[00:01:57]
+When you do and you store your clothes in a locker, do you expect to comeback and have your clothes still there? In some places you might even expect your clothes to still be there, even if you forgot gym lock. And you surely don't expect someone to have tried your clothes on, just because they wanted to see how they looked in your shiny red jacket.
+
+[00:02:18]
+If we look at rentals, take for example, Airbnb. We kind of assume that if we rent out a room, which is us providing a space for someone else to physically occupy, for a limited amount of time, we assume that after that time elapses, that person will remove themselves from that space.
+
+[00:02:40]
+Of course for the most part, this works out well. And for those cases where people don't follow the rental rules, there are laws and penalties that can be called upon. And these laws and penalties protect our home ownership rights. So let's talk about less tangible items like money.
+
+[00:03:00]
+First off, how many of you still receive a paper paycheck? Most of us virtually have our paycheck deposited into the bank. Dollars and cents don't physically pass through our hands. And when we use a debit card to purchase items, for example. We expect that as long as we had enough funds in our account, that we can freely purchase set items and take them home with us.
+
+[00:03:22]
+Now, banks will borrow against our funds and give funding to others through mechanisms such as housing loans, car loans, even educational loans. But we believe that whenever we need access to our funds it will still be available. And we also trust that the banks will do their own due diligence to ensure that they don't lose our money in bad transactions.
+
+[00:03:45]
+Of course, in the US, there's also some guarantees on this. You might argue that data is virtual, but today, so is money. So what happens when you put your data into the cloud? Can you move it out of the cloud, like your car out of the airport parking lot?
+
+[00:04:00]
+Can you apply penalties if someone keeps your data for too long as in rentals? Can someone borrow, make money off of it then return your original balance like with banks?
+

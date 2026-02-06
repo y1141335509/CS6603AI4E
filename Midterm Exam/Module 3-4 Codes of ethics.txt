@@ -1,0 +1,9 @@
+[00:00:00]
+>> Keeping the conflicts between laws and ethics, most professional boards impose codes or ethics codes that require members to uphold themselves to a higher standard. Most computing professionals for example, belong to the ACM, Association of Computing Machinery. The standards usually cover issues such as respect for others, and causing no harm not only through your personal actions, but through the results of your efforts, including those based on your assigned duties.
+
+[00:00:32]
+If the organization finds that a member violated the code, penalties can be as harsh as the vocation of membership for life. At this time, take a moment to go to the ACM code of ethics website and read through. You might notice that the language, although it provides guidelines does not provide an algorithm for solving ethical problems.
+
+[00:00:54]
+Another code of ethics you can review is the Computer Ethics Institute, where they list the 10 commandments of computer ethics. In summary IT also looks at respect for others and doing no harm. Again, most professional organizations now have a code of ethics, whether it's AAAI or IAAA and the common language used addresses whether our actions benefit a person, organization or both and or cause harm to others.
+

@@ -1,0 +1,45 @@
+[00:00:00]
+>> So let's turn again to descriptive statistics. The first one I like to discuss is the average or center measurement which is a summary measure of he overall level of a data set. So you might think that there is one measure for the average, but no. There are many commonly used methods to compete the average.
+
+[00:00:22]
+Mean, median, mode geometric mean for example. If you want to compute the average using the mean or the arithmetic average, I would add up all the scores together, then divide by the number of scores, which is pretty straightforward. If I want to compute the average using the median or the middle number, I would list the data in an ordered sequence and then select the middle value if the number of observations is odd.
+
+[00:00:49]
+If the number of observations is even, I would take the two middle values from this ordered sequence compute their sum, divide by and two that will give you a median value. But you know, in either case, would you say that at a 5% level of significance that the company was correct and stating that 30% of people like their product?
+
+[00:01:00]
+For example if my observation sequence is nine, three, six, seven, five, I could sort this in increasing order which would give me six as the middle value as the median value. As the middle value as a median value, if I then add another observation of say 2 to my sequence, than the median in this case would become 5.5.
+
+[00:01:25]
+So, you might see how you might get in trouble using the media. How do you figure out when you should use the mean versus the media in either case The mean is best for symmetric distributions. The median is best when the data is not normally distributed, since it is less sensitive to outliers or extreme scores.
+
+[00:01:47]
+Thus the median is traditionally a better measure than the need for highly skewed distributions. For example, if analyzing parameters such as family income or housing prices. Now this is not the entire way to think about the median and the mean. And really you have to understand your data and the trends, to decide which one is better.
+
+[00:02:13]
+Here's an example of using the concept of average to BS with data. In 2012, an Atlantic headliner was posted with the stack there 88.8 guns per 100 people in this country. They specifically stated in the article, the US has an average 88.8 guns per hundred people, the highest gun ownership rate in the world.
+
+[00:02:37]
+So the way they computed this value, is the average total of civilian firearms was computed and this equal to 270 million. They then divided that value by the total US population value in 2005, which equated to a little over 304 million. Then the result of that was multiplied by a 100 to get 88.8 guns per a 100 people.
+
+[00:03:08]
+So that makes perfect sense. But let's go over this math a little bit. If we look at a correct equation for determining average, say the mean, we should have added all the scores together then divide it by the number of scores. In this case, we should have added up all the guns, which they clearly did.
+
+[00:03:29]
+But then n really should have been the population of those who own guns versus the population of everyone. Now the data for this example can be found at the provided website. So how would this have changed the headline? Let's look at the stats provided by CNN. Based on the Gallup survey, they found out there was an average of 42% of households with at least one gun.
+
+[00:03:59]
+Okay, so n could be the number of households with at least one gun or if you ask whether you own a gun or not, according to a Pew study 30% of Americans own guns themselves. So really, n could be this 304 million times 30% which gives you a little over 91,000.
+
+[00:04:22]
+So a more representative headline could have this been 30% of Americans own on average 2.9 guns, the other 70% on average own none or something like that. Of course that headline is kinda boring so it wouldn't have made headline news. Another way to compute average is using Mode.
+
+[00:04:47]
+Mode represents the most frequently occurring number in a sequence. For example a sequence of scores or measurements. If you map the sequence using a histogram to represent a frequency distribution It would be the value observe most frequently or the highest point, like the a la mode on a pie.
+
+[00:05:07]
+Of course, the mode is undefined for sequences in which there are no repeated observations. For example, we can use the mode to calculate the average number of tickets purchased per person for a Georgia Tech football game. You can also BS with mode averages as well. For example, if you surveyed 100 people on a scale of 1 to 10 about their feelings on the ethical AI class, and more people rate it 10 than any other number that even if that value was only one more person that gave it a 10 rate, I can honestly say that, on average, people rated the course with the 10.
+
+[00:05:49]
+That is the most average.
+

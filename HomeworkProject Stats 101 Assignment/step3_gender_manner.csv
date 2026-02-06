@@ -1,0 +1,15 @@
+gender,manner_of_death_grouped,0
+Female,Accidental,55
+Female,Cannot be Determined,9
+Female,Homicide,52
+Female,Natural,281
+Female,Pending Investigation,16
+Female,Suicide,58
+Male,Accidental,628
+Male,Cannot be Determined,106
+Male,Execution,1
+Male,Homicide,1452
+Male,Natural,4654
+Male,Other,28
+Male,Pending Investigation,234
+Male,Suicide,798

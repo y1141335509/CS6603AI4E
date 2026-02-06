@@ -1,0 +1,36 @@
+[00:00:00]
+>> There are four primary ethical issues that we must think about when designing our algorithms. Privacy, do we have the right to control our personal information? For example, with students in an educational institution, they provide a lot of information. Not only during the application process, but after they matriculate.
+
+[00:00:21]
+Can students control what information the school collects about them? Can they erase anything from their records that they may not want there? And what happens after you graduate? Can students control the institution collecting where they might work, their email address, or their income level? Accuracy, when an algorithm makes a decision, who is responsible for the authenticity, fidelity, and accuracy of that decision, as well as the information that fed into making that decision.
+
+[00:00:54]
+For example, if an algorithm denies you a loan because you fit the description, who is responsible if it's downright wrong? Property, who owns the data? Who controls access to the data or the algorithmic decisions made with that data? And lastly, accessibility, what information does an organization have the right to collect?
+
+[00:01:17]
+Under what safeguards? What can they do with it after they've collected it? And what happens if an organization violates any of the rules established? What are the possible sanctions that can be levied against the company? After all, and like with professional boards, can you really revoke the license to collect our data from any of the large search firms, not to name any names?
+
+[00:01:39]
+When we think about ethical decision making, we also need to reflect on our own inner thought processes. We need to be honest with ourselves. What motivates us to view issues in a certain way? It's not good enough to say just because. We need to pull back the veil and identify our own environmental influences.
+
+[00:01:58]
+Perhaps it's culture, family, the educational training that you receive. For example, I know that I'm biased towards impacting kids and individuals with disabilities. Why? Because my research is about designing AI and robot systems for children with special needs. Thus when I wrestle with decisions about other issues I tend to view it through the harm it might impose on that vulnerable population first.
+
+[00:02:25]
+When we wrestle with an ethical dilemma, we also need to make sure we are consistent with our approach. Are we making exceptions to the rules because there's a group of individuals we want to protect and not another? Why is that? I'm not saying that it is right or wrong, but it is our duty to understand the parameters that we're using to make those decisions, since these will be the same parameters, we will encode into our algorithms for better or for worse.
+
+[00:02:51]
+Sometimes in making a decision, it might be helpful to use one of many different philosophical approaches. There are a number of models for ethical decision making in action. I'll discuss two of them, consequence-based and rule-based. In consequence-based ethical decision making, the outcome outweighs the method. Individuals thus choose the action that maximizes the outcome.
+
+[00:03:14]
+If maximizing the outcome delivers the greatest good to the most people, that would fall under the utilitarian view. If maximizing the outcome delivers the greatest good for long term self interest, that will fall under the individualism view. For example, if a self driving car has a choice between killing one person and killing 10 homeless criminals, under utilitarian view, the car should kill the one person given that maximizing life provides the greatest good.
+
+[00:03:44]
+On the other hand, if a self driving car has a choice between killing its rich Silicon Valley owner and killing 10 homeless criminals, under individualism view, the car should kill the 10 people. Value to society is the maximizing function. Although remember, value to society is subjective. In rule-based ethical decision making, the process is based on following the rules without regard to the outcome.
+
+[00:04:12]
+If the right choice respects the fundamental rights of all people, that would fall under the moral rights view. If the right choice ensures that all people are treated impartially and equitably, although that's sometimes an oxymoron, that will fall under the justice view. If we take, for example, the issue of privacy, under a moral-rights view, we could say that companies should not be able to sell people's data to other companies since that data could easily be used to manipulate people, which threatens their fundamental rights to autonomy.
+
+[00:04:46]
+We could also make an argument in the other direction that says companies should be able to sell people's data since that data can be used to ensure equitable treatment with respect to health care outcomes, for example, which is a quality of life interest.
+

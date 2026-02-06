@@ -1,0 +1,43 @@
+race_grouped,manner_of_death_grouped,0
+Asian,Accidental,15
+Asian,Cannot be Determined,5
+Asian,Homicide,53
+Asian,Natural,90
+Asian,Other,1
+Asian,Pending Investigation,9
+Asian,Suicide,46
+Black,Accidental,142
+Black,Cannot be Determined,29
+Black,Homicide,294
+Black,Natural,1348
+Black,Other,9
+Black,Pending Investigation,56
+Black,Suicide,94
+Hispanic,Accidental,247
+Hispanic,Cannot be Determined,26
+Hispanic,Homicide,645
+Hispanic,Natural,1211
+Hispanic,Other,7
+Hispanic,Pending Investigation,94
+Hispanic,Suicide,263
+Other,Accidental,13
+Other,Cannot be Determined,2
+Other,Homicide,28
+Other,Natural,137
+Other,Pending Investigation,6
+Other,Suicide,31
+Pacific Islander,Accidental,1
+Pacific Islander,Cannot be Determined,1
+Pacific Islander,Homicide,16
+Pacific Islander,Natural,7
+Pacific Islander,Other,1
+Pacific Islander,Pending Investigation,2
+Pacific Islander,Suicide,3
+White,Accidental,265
+White,Cannot be Determined,52
+White,Execution,1
+White,Homicide,468
+White,Natural,2142
+White,Other,10
+White,Pending Investigation,83
+White,Suicide,419

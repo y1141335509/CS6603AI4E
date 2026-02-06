@@ -1,0 +1,42 @@
+[00:00:01]
+>> In addition to analyzing data, there's the practice in statistics of interpreting data. Interpreting data often involves displaying it in some useful way, such as through charts or graphs. Of course, you might have been given a hint of this in the slides before. If your goal is to lie, cheat, manipulate or mislead, graphical displays are your best friend.
+
+[00:00:25]
+As an example, the bar chart on the left was used by the German Economic Development Agency GTAI to boast that German workers were more motivated and work more hours than do workers and other EU nations. From this chart, you might conclude that workers from Romania, UK, and of course Germany were the most productive, and workers from Italy and France were the least productive.
+
+[00:00:49]
+Of course, the bar chart on the right provides the reality. By warping the presentation of the left bar chart and not including 0, we can easily highlight the pro-Germany claims. But wait, the graph didn't explicitly lie, the left bar chart includes numbers. So all the data is provided for us to make a fair assessment.
+
+[00:01:12]
+40.4 Germany versus 37.4 France is obviously not that different. But the fact is, if we are not careful, we can't help but be easily sway by the visuals. Here's another example. If you look at this published graph, it creates the immediate impression that gun deaths declined sharply after stand-your-ground laws was enacted in Florida.
+
+[00:01:38]
+Stand-your-ground laws generally states that individuals can use force, including deadly force to defend themselves in certain situations without having to first attempt retreat even if they could do so. Based on this graph, it seems like the laws worked. Yay, for all the pro-gun folks. But in actuality, gun death actually increased by about 50% in the subsequent two years.
+
+[00:02:05]
+Wait, is the data on this graph just wrong? Nope, the vertical axis is actually inverted. Notice the zero on the y-axis was at the top instead of the bottom. So after 2005, gun deaths actually increased versus decreased. Again, all of the data is provided but graphs can be an awfully powerful tool for persuasion when used incorrectly.
+
+[00:02:32]
+And what about this one? The Times magazine is clearly doing better than its competitor. What's wrong? Hopefully you guessed that there was no zero crossing point on the y-axis. And what about those federal welfare numbers in the US? Over 100 million people now receiving some form of federal welfare.
+
+[00:02:51]
+Wow, that's huge considering that there were under 350 million people living in the US in 2012. So even if you consider that they don't include a zero on the y-axis, 100 million is still 100 million. What this data actually shows and what was measured was the number of Americans residing in a household in which at least one person was seen some form of government aid, which the chart calls some form of federal welfare.
+
+[00:03:18]
+So think about what this really means. And lastly, college costs seem to be going up, the wages aren't. Based on this graph, you'll spend more than twice what you'll make to college. 95,000 versus 45,000 in 2010. Okay, so most will agree that college class have increased. An exception being the OMSCS program.
+
+[00:03:41]
+The date on this graph is probably correct, right? Not exactly. The chart doesn't take into account one key fact. The four year degree cause is for four years of college. The earnings is for your first year out of college with a four year degree. Come on, do you really believe that you only make 45,000 total in your entire lifetime?
+
+[00:04:05]
+This graph also doesn't consider the hidden costs. What would your wages be if you don't go to college, i.e, wages for non-college graduates has diminished even more over the years. So let's do a little exercise to see how well you've been following along. Imagine that a faculty member argues at the number of students, matriculating into computer science has dropped sharply over the past few years because the university has limited CS admissions.
+
+[00:04:32]
+The admission officer argues that the difference in the number of students has been roughly the same from year to year. Based on the data in the chart, try your hand at creating a graph that supports the faculty's argument. Then try your hand at creating a graph that supports the admission officer's argument.
+
+[00:04:50]
+Although there are many ways to mislead with graphs, here's two examples to support either A and B. In graph A, you see that I've removed the zero crossing to mislead and support the faculty's arguments. Of course, I did. But in graph B, the misleading component is none. There is no misleading being done.
+
+[00:05:12]
+The data provided actually supports the admission officer's argument. The one question we might ask is, how does this rate relate to the overall admissions rate in the other schools and majors who need more data to determine if the CS admission rate is being limited? Or maybe it just correlates with the overall admission trends at the institute?
+

@@ -1,0 +1,69 @@
+[00:00:00]
+>> Three of the most popular tools for data analytics is Excel, R and Python. R and Python are both data analysis tools that need to be programmed. Although R used to be the most popular, a current trend is that Python is catching up with R in the field of data analysis.
+
+[00:00:20]
+In some aspects it has surpassed R, such as for machine learning and text mining applications. Based on that reason, we'll be focused on using Python in this course, which is a powerful general purpose programming language that is gaining traction as the preferred choice in data science applications. Anaconda is a free and open source distribution of both the Python and R programming languages that aims to simplify package management and deployment.
+
+[00:00:50]
+Jupyter is a browser based interpreter that allows you to interactively work with Python and R. Jupyter notebooks are documents produced by the Jupyter notebook app, which allows you to integrate Text, Code, as well as the results, whether they be figures, tables, etc., all in one document. And this course, there are a number of Python libraries that will be useful for data and analytics.
+
+[00:01:21]
+Numpy provides tools for performing mathematical and statistical operations on multidimensional arrays and matrices. Pandas provides tools for data manipulation. Scikit-learn provides tools for machine learning. Theano, tensorflow, and keras provides tools for deep learning. Statsmodels provides tools for statistical analysis. And now, we'll go over a lot of these as we go through this course.
+
+[00:01:49]
+For tools for visualisation, there is matplotlib and seaborn. And beautifulsoup and scrapy provides tools for web scraping. Of course, we will not discuss web scraping tools in this course. Because there are some serious ethical and privacy concerns associated with web scraping. But providing this on this list is done because I just want to make you aware that these tools do exist for anyone, even bad actors to use.
+
+[00:02:23]
+At this point, we'll go over a few basics on using Python and a Jupyter Notebook. No, this is not a comprehensive introduction. It's just to provide bits and pieces so that you can use it as a baseline to go deeper later on to the Python language. The first step in using jupyter is to fire it up in the browser.
+
+[00:02:42]
+This can be done by entering Jupyter Notebook at the command prompt. If you look under the course resources provided in this course, there is a document there that will walk you through some of these Jupyter basics. So after you fire it up Jupyter in the browser, Jupyter should be active.
+
+[00:03:00]
+You can then open a new notebook, upload an existing notebook or open up a safe notebook to start you out. Once your notebook is open, you'll need to import any and all of the library that you plan to use in your application. In the example we're going over right now, we're importing a number of data analytics libraries for use later.
+
+[00:03:21]
+To execute any of the commands in a block of code using the jupyter notebook structure, you can press shift enter to execute the jupyter cell or click the run command located on the jupyter menu options. Now I talked about data and algorithms. So the first set of commands I wanna present is about importing data.
+
+[00:03:44]
+Importing data, of course, is the the first important step in any data science program. Often in data science and data analytics, you'll work with data and comma separated value, CSV files. It's become the standard file format for most data scientists today. As such, in the data files made available in this course, you will notice that most of the files we will provide will have the same file format.
+
+[00:04:10]
+Pandas, which I mentioned before in the list. Pandas allows you to deal with the common issues found when importing data found in CSV files. In the example shown, we have a file called salaries.csv. To read a data from the CSV file, you would use, in this case, the Pandas command read_csv.
+
+[00:04:32]
+Now once your data is importedt, there are a host of commands that allow you to access individual records by rows, columns or other special indices. The most commonly used pandas object is the data frame. Now a data frame is a two dimensional data structure, ie data is aligned in a tabular fashion in rows and columns.
+
+[00:04:54]
+You can think of it like a spreadsheet. One way to create new datasets is by creating an array using numpy and then translating it into the dataframe format. You can also save data whether it's created from scratch or after you've manipulated it from code. You can save it back int a CSV file.
+
+[00:05:14]
+Using the save data to CSV command. Now again, I'm just giving you bits and pieces of some of the commands that will be useful and it's up to you, based on some of the resources to do a deeper dive, into what's available. Now, what's nice about dataframes which I just mentioned, is that they can potentially have columns of different types, ie the same column can have mixed types of value which is amazing and wonderful.
+
+[00:05:43]
+For example, we could have a dataset that has a column where we'd like to store a student's grade average and we'd like to use a letter grade such as A, but we'd also like to use a number such as 95. And in the same column without having to worry about, say, typecasting one or the other.
+
+[00:06:03]
+Dataframes allows you to do this. Example data types are object, which indicates that a column has mixed types of data. And this is the data type of the values for example in a column. You can also have int for integers, float for decimal data types, datetime to represent dates and times.
+
+[00:06:23]
+And many different complex forms and fashions and ways. Now these are not all the data types, these are some of the more common ones. But again, one of the amazing things about data frames is this object data type which allows you to use the mixed types of information in the same column.
+
+[00:06:45]
+Now, say you import a data set. How do you even know what's there? So one of the commands that you can use to view what data type is associated with your data or Data Frame columns is to use the Command D type or D types. Syntax and parameters can easily be found online.
+
+[00:07:04]
+Although there are many online resources, one of my favorite go to places to discover all the nuances of these commands in Python is the Python Software Foundation website, docs.python.org. It lists and documents all of the commands you could possibly think of and the structure and the nuances in order to use these commands.
+
+[00:07:29]
+Other commands associated with viewing what information is stored in a data frame. The size D types are columns, axes, ndim, size, shape and values, to name a few. So why are commands like this useful? Well, say for example, you read in a CSV file that you yourself didn't create.
+
+[00:07:49]
+And like I said, before you even start manipulating data. You really do need to do some inspection on its content. What data is being represented in this file? How large is there? Is there any emitted data that could possibly happen in the data set that I'm bringing in?
+
+[00:08:07]
+I mean, there are a host of questions you can ask and should ask about a data set that you might inherit. These kinds of commands where you can look at the attribute and do a little bit of inspection will help you decipher the data that you might be using our processing or manipulating.
+
+[00:08:26]
+These last set of commands that you see represents some that are associated with descriptive stats. But we'll go more into this and how they are useful in the next set of lessons.
+

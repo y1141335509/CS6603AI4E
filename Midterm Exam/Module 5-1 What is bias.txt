@@ -1,0 +1,30 @@
+[00:00:01]
+>> In this module, we're gonna talk about bias. More specifically, we're going to discuss at a high level examples of algorithmic bias, sources, and types of bias, and it can be measured. Later on in this course, we'll have a deeper dive into this concept, and examine computable measures for quantifying bias, and discuss algorithms to mitigate it.
+
+[00:00:25]
+But at this point, I want you to get a feel for what we are dealing with as we move forward through this course. So what is bias? In a social context, bias is a predisposition to view a particular group or individual members belonging to a particular group in a certain way.
+
+[00:00:44]
+Although bias is often associated with negative influences, biases impacts nearly every aspects of our lives from our family relationships to our outlooks on social issues. As discussed earlier when we talked about law and ethics, bias goes bad when it leads to discrimination or unfair treatment towards others because of their group membership.
+
+[00:01:07]
+When bias ties to a distorted truth or exaggerated belief about a person or group, this is classified as a stereotype which can lead to prejudice and discrimination. Yes, everybody has biases, hidden or not, that could manifested in certain situations. Scientific research has demonstrated that biases, which we might think are absent, remain as mental residuals in all of us.
+
+[00:01:36]
+What this means is that we subconsciously or implicitly view others through the lens of our own biases. And when we make snap decisions that involve others, this lens heavily influences those decisions. The fact is, we are all different on some dimension, whether that's based on appearance, religion, economic status, or where we grew up.
+
+[00:02:00]
+If we're a place in a situation with others, those differences will inherently color our judgments if we aren't careful. In fact, in 2014, researchers at MIT design an experiment called the Moral Machine. The idea was to crowdsource people's decisions on how self driving cars should prioritize lives in different variations of the trolley problem.
+
+[00:02:26]
+The classic trolley problem goes like this, you see a runaway trolley speeding down the tracks about to hit and kill five people. You have access to a switch that could change the trolley and make it go on a different track or a different person would meet an untimely demise.
+
+[00:02:42]
+Should you hit the switch and end one life to spare a five? The moral machine expanded on this concept to determine people's biases with respect to certain scenarios with self driving cars that involved looking at women versus men, young versus old, and higher social status versus lower among others.
+
+[00:03:03]
+What they found is that biases different among so many dimensions, among cultures, among economics, among geographic locations. At the end of this module, I challenge you to examine your own biases by visiting the moral machine. After which ask yourself these questions, did anything surprise you? Why or why not?
+
+[00:03:27]
+As I said before, if we don't own up to our own imperfections, and admit our faults, how can we as developers begin to develop algorithms that are fair and unbiased towards others?
+

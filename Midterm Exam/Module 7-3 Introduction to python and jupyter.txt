@@ -1,0 +1,6 @@
+[00:00:00]
+>> In the rest of this lesson, we'll go over some Python libraries that cover basic statistical measures and data analytics. If you're already a pro at Python, the rest of this lesson is optional. Although there is one video in the next slide that you might want to navigate to.
+
+[00:00:19]
+So watch the linked video to see a quick cartoon motivating the reason for understanding stats. Of course, if you are new to Python or need a refresher, then continue on with the lesson after the video. Since the next set of assignments we will have in this course will rely on you having a working knowledge of Python.
+

@@ -1,0 +1,18 @@
+[00:00:00]
+>> Here's another way to mislead with averages. Say you were a real estate agent and you were trying to convince people to move into a particular neighborhood or not move into a particular neighborhood, depending on your inner motivations. You could, with perfect honesty and truthfulness, tell different people, depending on who they are, that the average income in the neighborhood is either 150,000, 35,000, or 10,000.
+
+[00:00:30]
+Now, how is that the case? The 150,000 figure is the mean of all incomes of all the families in the neighborhood. For example, the 35,000 figure could represent the median and the 10,000 figure could represent the mode. Wait, does that make any sense? Probably not. So let's go a little bit more deeper into this example.
+
+[00:00:53]
+So let's imagine that this particular neighborhood is lucky enough to be near a custom-built lake. And the one home with a lake view is a giant mansion on 50 acres that is owned by a Rock Star, with gates, and spikes, and guard dogs to keep out the rest of the neighborhood of lower-income individuals.
+
+[00:01:17]
+And the neighborhood has a few middle class families that haven't been able to afford to move out. So the mean represents the incomes of all the families in the neighborhood. So in this case, it includes a summation of the one celebrity making over 4 million, the five recent Georgia Tech grads at 150k, the 14 families at 50k, and one hard-working single guy at 35k.
+
+[00:01:43]
+Now we add to that the 20 families making 10k. Now that total, if we divide it by the number of households, the number of families, we will come to the mean. And in this case, that mean is 150k. The 35,000 figure is the median. So in this case, if we order the sequence of the 20 families making 10k, so 10k, 10k, 10k, and so on, and then adding the 35 and 50, all the way to the 4 million, and take that middle number, the median, it happens to be 35k.
+
+[00:02:19]
+And the 10k figure is the mode, since it has the most number of families and households making that amount of money. So in this case, 20 is the largest number of families making 10k. So the 10k figure is the mode. And yes, I can still use the word average to represent all these values.
+

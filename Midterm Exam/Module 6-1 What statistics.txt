@@ -1,0 +1,30 @@
+[00:00:00]
+>> So why is statistics so important? Data is everywhere we turn, we produce a tremendous amount of data through our online interactions, through our wearable devices, with our mobile devices. Statistical techniques are methods used to make sense of all this data. Through the collection, organization, presentation and interpretation of data, we can use statistics to assist in making more effective decisions.
+
+[00:00:29]
+More specifically, we can design algorithms that can make these decisions for us, which then directly impacts our lives, hopefully resulting in positive outcome. Unfortunately, statistics, if exploited incorrectly, can also be used to lie to us, to warp the truth, to make the data say things that aren't really true.
+
+[00:00:51]
+Bad statistics are all around us. Hopefully, by the end of these modules, you'll learn how to identify them, these bad statistics, so that you aren't using them as input into our evaluation of your own AI algorithms. One of the first early known instances of statistics occurred in 1662.
+
+[00:01:12]
+During this time, during the Renaissance, data was collected on the population, and the economy associated with the Italian city states of Venice and Florence. The term statistics derived from the word state, was used to refer to a collection of facts of interest to the state. One set of facts of interest was collected and published by the English tradesmen John Graunt in a book entitled natural and political observations made upon the bills and mortality.
+
+[00:01:45]
+Graunt's case study was to use the London bills of mortality to estimate the city's population in 1660. To estimate population, Graunt surveyed households in certain London parishes and discovered that on average, there were approximately three deaths for every 88 people. Since London bill cited 13,200 deaths in London for that year, Graunt estimated the London population to be about 13,200 * 88 / 3 = 387,200.
+
+[00:02:19]
+So take a few seconds to think through this. What could potentially be wrong with the statistic. First off, if the households he surveyed were located in higher economic neighborhoods, his estimation is probably too low. If on the other hand, he surveyed households in lower economic neighborhoods, his estimation is probably too high.
+
+[00:02:40]
+Of course, this all depends on the ratio of people living in each type of neighborhood. And what about accounting for those individuals that might be homeless, and not associated with a typical household? Does the death numbers include those individuals? What other things could you think of that could possibly be?
+
+[00:02:58]
+So you can see how, all though published as hard cold facts, statistics can be computed in many different ways, depending on a number of factors. We'll focus on a few of these in the next set of modules. So why is understanding Bad Statistics, i.e the BS of Statistics important?
+
+[00:03:20]
+How does statistics, whether it is truthful or not, matter of for big data, artificial intelligence, or machine learning. In truth, being literate in statistics means not only that you're able to read and understand data, but you will be able to understand how this data can be used to help train your algorithms in more unbiased and fair ways.
+
+[00:03:45]
+Being a good developer of algorithms, also means having a deep understanding of the data used to train those algorithms, as well as understanding its complexity and limitations.
+

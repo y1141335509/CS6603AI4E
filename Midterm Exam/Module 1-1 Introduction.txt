@@ -1,0 +1,6 @@
+[00:00:02]
+>> Welcome to Module 1, Data, Individuals and Society. After completing this module, you should gain a good understanding of the power and impact that analytics AI Machine Learning have on individuals and society. We will cover a wide range of societal issues, ranging from fairness and bias to ethics, legality, data collection and privacy.
+
+[00:00:28]
+My goal in this module is to leave you with a solid enough grounding to be able to understand as well as argue for, or against the concerns that might arise when deploying AI into society.
+

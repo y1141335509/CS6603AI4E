@@ -1,0 +1,45 @@
+[00:00:00]
+>> So what's the problem? Organizations aren't really concerned with you as a specific individual. Rather they are concerned with you as part of a collective, a group of individuals with similar behaviors and preferences. The problem with that though is in order to target an audience, data has to be generalized about the whole group based on the collection of data associated with those belonging to that group.
+
+[00:00:24]
+For example, if a company wants to sell a new car, and it finds out that college educated men with children were more likely to have owned a similar competitive model, then the company is more likely to identify a target audience based on those group characteristics. These assumptions of course, are based on historical data, which means it can also embed our historical biases.
+
+[00:00:47]
+This fact causes a host of problems as we continue to go beyond simple advertising to adopting algorithms that make decisions impacting our day to day activities and lives. To give you a feel for the depth of the abuse that can happen when designing algorithms based on historical data, I want to go through a few examples.
+
+[00:01:07]
+In a 2016 paper, researchers Wu and Zhang claimed that based on a simple headshot, their algorithm could distinguish criminal from non-criminal faces with nearly 90% accuracy. They also argued that their algorithms were free from the biases and prejudice that cloud human judgment. So let's poke a little at their findings.
+
+[00:01:27]
+Let's first examine the training data that was used to train their algorithms. The researchers collected over 1,800 photos of Chinese men aged 18 to 55, with no distinguishing facial hair, scars, or tattoos. About 1,100 of these were photos of non-criminals scraped using a web spider from a variety of sources on the web, and a little over 700 of the photos were pictures of criminals provided by police departments.
+
+[00:01:55]
+Okay, so let's scrutinize this a bit more. Police departments take mug shots. People who are getting their mug shots taken are typically not smiling happy people looking for a job or a date. Whereas if I'm volunteering to put my photo online, I'm most likely posting my favorite headshot trying to impress the viewer.
+
+[00:02:15]
+So if I then train an algorithm on distinguishing criminals from non-criminals using this data, what am I actually learning? Going back to the sample faces from the training set as shown in the figure, you might notice that the criminals are slightly frowning whereas the non-criminals are slightly smiling.
+
+[00:02:35]
+Hmm, maybe if I took photos of smiling criminals, the algorithm wouldn't have worked as well. So this type of science has been seen before where bad data is used to make decisions. In fact, this practice of using an individual's appearance to infer inner character is known as physiognomy.
+
+[00:02:53]
+One of the first documented cases of this was in 1876, when an Italian scientist named Lombroso was trying to pinpoint the differences between criminals and typical individuals. By taking body measurements of known criminals, Lombroso professed that criminals could be identified by a set of physical abnormalities, whether a sloping forehead, unusually sized ears or even a hooked nose.
+
+[00:03:18]
+Of course these theories were later debunked, but Lombroso's theory of the born criminal dominated thinking about criminal behavior into the late 19th and early 20th century. Although we know just at this born criminal theory this type of decision making of taking human data and generalizing it to truth is still being done today.
+
+[00:03:39]
+But instead of this generalization being implemented by people, it's being done by training algorithms to do so. And unfortunately, when algorithms are doing so, it's harder to determine if it's hogwash or truth. Another example of this is in a study uploaded in 2017 in which researchers developed the machine learning algorithm that correctly distinguished between gay and straight men 80% of the time and 74% for women.
+
+[00:04:06]
+Based on data from a popular US dating website, researchers used a filter to select 35,000 facial images of about 14,000 people with gay and straight, male and female all represented evenly. They then compared the results of their trained deep neural network in guessing sexual orientation to results from guessing humans solicited via Amazon account.
+
+[00:04:28]
+Just as Lombroso used data to support bad science, the researchers equivalently used data to profess that sexual orientation was correlated with gender atypical facial mythology. In fact, they concluded among other things that gay men had larger foreheads than heterosexual men and lesbians had smaller foreheads than heterosexual women.
+
+[00:04:52]
+This example is just one of many to showcase how 150 years after Lombroso algorithms are being used to support bad science about this area of physiognomy. Even the researchers themselves were convinced that the superior performance of the algorithms provided an opportunity to prove this debunked theory of using an individual's expression and appearance to infer any character.
+
+[00:05:19]
+Because after all, the human brain isn't quite as good as a neural network in associating our facial characteristics to our sexual orientation. Stay tuned folks, in this class, we will go over so much more than this one example.
+

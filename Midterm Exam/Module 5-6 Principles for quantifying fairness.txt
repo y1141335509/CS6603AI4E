@@ -1,0 +1,21 @@
+[00:00:00]
+>> We will go much more in-depth into algorithmic fairness and the design of such algorithms later on in this course. But I want to give you a taste for two different approaches based on the bank loan example. One concept of fairness is based on group fairness. One method for assessing group fairness is for using statistical parity which would require that given two groups A and B, the same percentage of individuals in both A and B will recieve bank loans.
+
+[00:00:28]
+Thus if 80% individuals in group A receives loans, 80% of individuals in group B would recieve loans. So what happens though if in really 80% of A is likely to repay, but 60% of B is? Then a statistical parity the correct thing to do? It might seem fair to individuals in each group but is it fair to the bank that's making loan?
+
+[00:00:53]
+Should the bank be required to knowing we take a loss in order to ensure a group fairness? If the bank is required to do so, then we probably choose then to go with the loaner rate of 60% for each group. But then, is this fair to the 20% from group A that will no longer be eligible to receive a loan?
+
+[00:01:12]
+Fairness is not easy. On the other hand, we can instead look at individual fairness. Under this fairness concept, a consistent or individually fair algorithm is one in which similar people experience similar outcomes. In this example, let A and C denote the counts of a denied loan, ie, a negative decision, for unprotected A class, and protected B class.
+
+[00:01:39]
+Let n1 and n2 denote the number of individuals that belong to each group respectively. Let p1=a/n1 if the proportion of loans denied for the protected group. And p2 equals C divided by n2 be the proportion of loans denied for the unprotected group. To ensure fairness, the risk difference also known as absolute risk reduction should be minimal.
+
+[00:02:04]
+The UK uses this concept as its legal definition of a fairness measure. Or, to ensure fairness, the risk ratio, also known as relative risk, could be used. The EU Court of justice has given more emphasis on this metric as a measure of fairness. Of course, ensuring consistency could also result in everyone being treated equally badly.
+
+[00:02:26]
+After all, if 100% of each group is denied a loan, there will also be no difference and thus everyone can be treated consistently fair.
+

@@ -1,0 +1,36 @@
+[00:00:00]
+>> So, what is Big Data? Big data is the term increasingly used to describe the process of applying serious computing power the latest in Machine Learning and Artificial Intelligence, AI, to seriously massive and often high complex sets of information. The definition of big data? Quote, who really cares?
+
+[00:00:24]
+It's what we're doing with it. These two quotes from well respected individuals really defines what it is that we're talking about when we say big data. It really doesn't matter what your definition is, or whether you even believe that big data is big and massive. It really is about what you're doing with it.
+
+[00:00:44]
+And at the end of this course, I hope that you really care about the impact that the data has and the algorithms that are deployed that deal and address that data. We create a ton of data. If you look at the year 2019, we see that there is 2.5 quintillion bytes of data created each day.
+
+[00:01:05]
+Every minute of the day, Snapchat users share over 500,000 photos. More than 120 professionals join LinkedIn. Users watch 4 million, over 4 million YouTube videos. Almost 500,000 tweets are sent on Twitter. Instagram users post almost 50,000 photos that's every minute of the day. And that was the year 2019.
+
+[00:01:35]
+Google, now processes more than 40,000 searches every second. That's 3.5 billion searches per day. The rate of increasing these numbers grows every day, every month, every year. So imagine what it is now. Why does this matter? AI Machine Learning algorithms are being deployed by organizations to make many many decisions that impact us in direct ways in our everyday lives.
+
+[00:02:06]
+They're being used to filter applicants for jobs and college admissions. Approving applicants for loans, their rates, how much? Bank credit, credit cards, predicting your levels of risk for insurance, determining if they should even insure you because of health risk, or provide you with any health benefits. User profiling for policing purposes and to predict whether they should let you out of jail or keep you in and identifying risks of developing mental health problems.
+
+[00:02:39]
+You can see how some of these decisions could provide a positive result, a positive impact. But you can also see how it can go very wrong. The goal of this course is how do we design algorithms that effectively deal with the large amounts of data that are used to train them, while ensuring their outcomes aren't well, misused.
+
+[00:03:04]
+We will examine various AI Machine Learning techniques that can be used to counter balance the potential abuse and misuse of learning from big data with the focus on the positive impacts of these technologies on society. Throughout this course, I'll throw out terms such as big data. Deep Learning, Machine Learning and AI.
+
+[00:03:28]
+And just so we are all on the same page, I will use these terms interchangeably in this course. So I wanna take a moment to discuss a little bit on how they are different. Artificial Intelligence, AI, which is more than Machine Learning and Deep Learning. And in fact, it encompasses both those fields.
+
+[00:03:46]
+Deep Learning is a subset of Machine Learning, and mostly encompasses tools such as Deep Neural Networks right now. We'll discuss some of these methods later, since a lot of the abuse we see comes from the utilization of these tools. I will say that AI and big data are overused terms, especially in the media, but we are concerned with both.
+
+[00:04:06]
+And so in this course, just think of them as interchangeable terms, even though they're not because they all impact the algorithms that we create. And finally, statistics, lovely beautiful stats we'll have some fun with decoding and learning some basic stats in this class that are needed. I've used stats as the glue that underlies all these algorithms.
+
+[00:04:31]
+We'll examine how stats can both abuse algorithm outputs, but also how it can help us mitigate some of the resulting biases.
+

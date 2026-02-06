@@ -1,0 +1,30 @@
+[00:00:00]
+>> In the US, there was something called intellectual property rights. That basically says, as creators of our own data, we also own that data. And anyone who replicates our uses that data without our authorization is violating our rights. Okay, that makes sense. So wait, what's going on then?
+
+[00:00:21]
+How is it then that our data is being used in sometimes fairly abusive manners? Most of us probably don't believe we authorize the re-use of our data for nefarious purposes, like we saw and the Cambridge analytica data scandal. So here are some snapshots of the uses we've authorized with our data, when we voluntarily use many, many, many of the, quote unquote, free services provided online.
+
+[00:00:52]
+In short, what belongs to you stays yours. Okay, so Google agrees that you own your data. That's a good start. In another line we see, quote, when you upload, submit, store, send, or receive content to or through our services, you give Google and those we work with a worldwide license to, end quote.
+
+[00:01:16]
+Basically do anything we want with it even after you stop using our services. Okay, so not sure how I can stop using Google, that's sort of means I can't do my job, communicate with anyone via Gmail. Let's take another one. Okay, there's the word intellectual property right used.
+
+[00:01:38]
+So there is some acknowledgement in the Facebook agreement that the data is yours, but quote, you grant us a non-exclusive, transferable, sub-licensable, royalty-free, and worldwide license to host, use, distribute, modify, run, copy, publicly perform or display, translate, and create derivative works of your content, end quote. Yeah, and share with others, of course.
+
+[00:02:07]
+So this is Facebook, it may be a bit easier to not use and still be a human. But still, these are just two examples, but they apply to most every online service out there. Next time you sign up for a new service, take a look at the terms and conditions.
+
+[00:02:25]
+I mean, really take a look and read it. They should all have some clause that basically says thank you for your data, by clicking Submit your authorizing our use and good luck getting it back. Luckily, or unluckily, there's a small hiccup to this unchecked usage of our data.
+
+[00:02:43]
+Governments are starting to step in with regulations. GDPR, for example, recently imposed new rules on organizations that offer goods and services to people in the European Union. It also applies to organizations that collect and analyze data tied to your residence, no matter where they are located, which basically covers most companies with an online presence.
+
+[00:03:06]
+Companies continue to scramble to ensure compliance to this. In fact, in 2019 Francis data protection regulator, find Google about 56.8 million US dollars for failing to comply with GDPR. One of the more interesting highlights in the regulations is the clause, the data subject has the right to request erasure of personal data related to them.
+
+[00:03:32]
+The question though, if that data is aggregated with other data sets and used to train an algorithm, sure, the companies can erase the data. But what about the inferences made with that data?
+

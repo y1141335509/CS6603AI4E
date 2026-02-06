@@ -1,0 +1,33 @@
+[00:00:01]
+>> In this lesson, we're going to delve into the relationship between ethics and law. Both are focus on providing us as both individuals and as a society guidance to determine what's right versus wrong, but there are some differences. In this course, we're concerned with the ethics of big data of AI, of machine learning.
+
+[00:00:23]
+But some of those ethical considerations will overlap with law. In other cases, they will not. The classical definition of law is a system of rules that protect the legal rights and define the duties of a community of a society. Laws are usually established by a governing body. One that has the official power to enforce the law by punishing those who do not comply with the law.
+
+[00:00:49]
+Ethics on the other hand are defined as a set of principles that distinguish between morally right and wrong, morally good or bad. When violating ethics, unless you're also violating law, there's usually no external penalty. For example, most communities believe lying is morally wrong. But as long as you don't break the law by lying say, by signing a legal document using someone else's name, then the only outcome might be personal remorse or embarrassment if someone finds out about your moral transgression later on.
+
+[00:01:29]
+In many cases, law and ethics overlap, such that if the action is deemed unethical, that action also violated a law. For example, stealing money from another person through Bitcoin Ponzi schemes, even if they are richer than you is both unethical as well as illegal. A car company using software to fake emission test results in the US is also both unethical as well as illegal.
+
+[00:02:00]
+In other cases, law and ethics don't overlap. For example, predatory lenders such as payday loans, which may offer individuals alone with short term due dates, and annual percentage rates that can exceed 300% is legal. But many consider unethical, especially as they tend to target those from low income communities.
+
+[00:02:23]
+And in extreme cases, ethics and law directly conflict. For example, trespassing on private property in order to protest laws deemed unethical, such as with the Hong Kong student strikes our citizens during the US civil rights era, would likely be deemed as ethically just, even though these acts are considered illegal.
+
+[00:02:47]
+So in ethics, deciding the right course of action is usually not that simple. Most ethical decisions are wroth with complexity. There are usually multiple options possible, each resulting in a combination of desirable and undesirable outcome. What makes ethics turn into an ethical dilemma? Is that the right decision?
+
+[00:03:10]
+It's difficult to determine. In addition, ethical decision making that is easy to resolve in say a classroom or learning environment such as ours, is far more difficult to personal resolve when confronted with it in real life. The other question is, whose moral principles are actually the right ones?
+
+[00:03:32]
+In 2017, a startup company founded three former Google employees thought that AI could be the answer to one moral dilemma, how to get your employees to be happier at work. Most people believe that employers have a moral obligation to look out for the welfare of their employees. The startup Humu address this by using AI to dig through employee data, in order to identify behavioral changes that are likely to make the biggest impact on elevating a workforce's happiness.
+
+[00:04:04]
+Then it use personalized emails and text messages to nudge each employee into small actions that could advance them to a blissful state of happiness. The outcome was measurable improvements in retention and innovation, good for the company and happiness. Good for the employee. On the other hand, many tools that deal with ethics don't try to use AI to enforce their own moral principles, but rather try to guide individuals to ask good questions that could lead to good ethical choices.
+
+[00:04:42]
+When you have a moment, take a look at the app developed by the Markkula Center for Applied Ethics at Santa Clara University. Through a step-by-step decision making process, the app walks individuals through a process of analyzing the options from the point of view of utility rights, justice, the common good and virtue.
+

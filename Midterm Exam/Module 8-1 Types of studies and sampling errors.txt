@@ -1,0 +1,30 @@
+[00:00:00]
+>> As defined in the lesson before, descriptive statistics are the methods and techniques for organizing, summarizing, and presenting data in an informative way. We'll go over a few of this including frequency tables, histograms, mean, and variance. And these are just a few of the ones that are useful in descriptive statistics.
+
+[00:00:24]
+Inferential statistics, which will cover in a later module, is the methods and techniques used to determine something about a population on the basis of a sample. Where population represents the entire set of individuals are objects of interest, are the measurements obtained from all individuals are objects of interest, and the sample is a portion or part of the population of interest.
+
+[00:00:54]
+In this course, we will be examining AI and machine learning techniques for modeling trends are making predictions based on data as one form of inferential statistics. Besides modeling trends or making predictions, inferential statistics can be used in many types of studies, for example, experimental, correlation, or quasi experimental studies.
+
+[00:01:21]
+Although, we will not go in-depth into discussing how to setup a human subject study. Many of the examples I will present in this class cause ethical issues because of the objectives of their study. For example, in 2014, it came out that Facebook's data scientists had conducted an emotion contagion study, in which they manipulated the needs feeds of over 600,000 users.
+
+[00:01:49]
+The variable they manipulated was the users post, they either remove all of the users positive pose or all the users think they're post. The second variable, that was observed and measured was the users mood, they wanted to measure in computer to see how the manipulation on one variable i.e., post, affected the measurement of the other, i.e., mood.
+
+[00:02:13]
+This is an example of an experimental study. So now that we have an idea of definitions of a few studies where statistics is the key, I wanna talk about the sample selected to represent the population. The samples upon which you will be deriving your stats, the sampling scheme, which we will discuss in much more detail later can introduce all sorts of biases in your analytics.
+
+[00:02:40]
+If the sample doesn't adequately represent the population, only represents a portion of the population, your models and results will be completely wrong when applied back to the entire population. This difference, this discrepancy between your population Aad your sample statistics is called the sampling error. Let's take an illustrative example that uses a binary gender category, saying you have two sets of sample selected from the same population of college students.
+
+[00:03:12]
+In this example, you might notice that sample set one has the age and gender approximately right. But the IQ is a bit low when compared to the population. Now, if you look at sample set two, it has the age of IQ approximately right, but the gender statistics is a bit off.
+
+[00:03:32]
+So in the first case sample set one, if I'm designing courses around this statistic, I might not include as much math in my course, for example. In the second case, I might include a lot more math but to ease the pain, I might invite a balance of guest speakers that match the gender characteristics of my audience.
+
+[00:03:53]
+If I just based my course design on the stats in either case, I would make mistakes, of course the right thing to do is to do what's right, keep the math, provide math tutorials, invite guest speakers, and just balance the gender. Remember, stats can get you into trouble if you're not careful, and so sometimes we have to think about what we can do despite those stats.
+

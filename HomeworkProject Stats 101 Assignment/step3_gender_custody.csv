@@ -1,0 +1,17 @@
+gender,custody_status,0
+Female,Awaiting Booking,15
+Female,Booked - Awaiting Trial,106
+Female,Booked - No Charges Filed,32
+Female,In Transit,2
+Female,Other,14
+Female,Out to Court,1
+Female,Process of Arrest,67
+Female,Sentenced,234
+Male,Awaiting Booking,82
+Male,Booked - Awaiting Trial,925
+Male,Booked - No Charges Filed,171
+Male,In Transit,31
+Male,Other,184
+Male,Out to Court,13
+Male,Process of Arrest,1534
+Male,Sentenced,4961

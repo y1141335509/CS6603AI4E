@@ -1,0 +1,30 @@
+[00:00:00]
+>> Closely linked with bias is the concept of fairness. In the long run, what we really want is to make sure that our algorithms act in ways that are fair. Even if biases might exist, of course, what is meant by fairness is a somewhat vague and circular term.
+
+[00:00:19]
+Fair to whom, and in what situations? Associated with bias and fairness, is also concepts related to accountability. How do we supervise and audit machines that might have a potentially negative impact on our society? Transparency, can we understand the decisions that an algorithm makes? And have not, can it at least explain why it acted in a certain way?
+
+[00:00:44]
+And AI safety. Can we make AI that has positive impacts, and aligns with our societal values without it also imposing harms, sometimes unattended on our communities. Fairness is not easy. And there was constant tension between different notions of fairness, what methods should be used to achieve fairness, and balancing between fairness and algorithm accuracy.
+
+[00:01:10]
+For example, the graph here shows a scrub version from the web on the emissions statistics for Georgia Tech based on average SAT/ ACT scores and GPAs. What's interesting to know, there seems to be some individuals that were accepted that had high GPAs, but lower SAT and ACT scores.
+
+[00:01:32]
+There were also some individuals that were denied admissions, that had both high GPAs. And higher as ACT/SAT scores. How do you design a fair algorithm based on this data? Students with high GPA and high SAT scores might possibly argue that the algorithm was unfair. The fact is, this data doesn't show all of the inputs used to make admission decisions.
+
+[00:01:57]
+It doesn't tell the story of the athletes scholar or the high school entrepreneur. Are the fact that there're so many applicants applying to computer science that in missions to see this programs has become much more competitive, than simply being admitted to the university. So in this case. What's considered fair?
+
+[00:02:17]
+Defining fairness and designing a fair algorithm is not easy. Here's a hypothetical example. Suppose we are a bank trying to fairly decide, who should get a loan based on a prediction of who is most likely to pay us back. Suppose we have two groups, A and B. Where B is the sensitive attribute correlated with a protected class.
+
+[00:02:39]
+The simplest approach to design a fair algorithm, would be to just remove the sensitive attribute from the data so that our classifier doesn't know the sensitive attribute. And this can be biased by it. But let's look closer at this data. If, as in the case for many data sets, the sensitive attribute is correlated with any of the other attributes, just removing the sensitive attribute isn't good enough.
+
+[00:03:04]
+In this hypothetical case, we see that the postal code correlates directly to the A and B labels. A is linked to a gender postal code. And B to another schools postal that will go innate. Although, this is a hypothetical example in most data sets. it's east to predict a sets of attributes.
+
+[00:03:25]
+And we have lots of other information. For example, home address, spending patterns, educational, and given all of data that is collected about us. We need much more advanced approaches, in order to design algorithms that are fair and unbiased.
+

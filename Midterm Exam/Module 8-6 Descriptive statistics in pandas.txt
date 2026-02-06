@@ -1,0 +1,15 @@
+[00:00:00]
+>> In the rest of this lesson we'll go over some Python libraries that cover basic descriptive statistics. Again, if you're already a pro at Python the rest of this lesson is optional. In that case, just skip to the next lesson. Of course, if you're new to Python or just need a refresher, then continue on, since the next set of assignments in this course will rely on you having a working knowledge of Python.
+
+[00:00:28]
+We already discussed reading in a data file in the first tutorial. So, go ahead and read in the salaries that csv file provided, as we'll use that data for the next set of commands. So, if you recall, we discussed a bit about experimental studies earlier on. So, imagine for this data set you had different groups, A and B in your data set and you like to separate them out and calculate statistics for each group.
+
+[00:00:55]
+In this case you can use a command, groupby to group your data based on the variable of interest. As you might see in this command, this next command, we can then run the main function over each group to find out the mean associated with, in this case, professor rank.
+
+[00:01:15]
+We can also get a summary of a host of descriptive stats by using the describe command. Pandas describe is used to view some basic statistical details like percentile, mean, standard deviation, a lot of good data can be discovered using the describe command. We can also calculate and even graph the frequency distribution or cumulative frequency distribution, associated with the data set using the hist command, as shown on this example.
+
+[00:01:50]
+Finally, to compute and graph the data set of quartiles, we can use the boxplot command.
+

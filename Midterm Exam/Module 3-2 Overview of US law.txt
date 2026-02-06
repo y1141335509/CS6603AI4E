@@ -1,0 +1,48 @@
+[00:00:00]
+>> So most countries, including the US, have categories of laws. In the US, these fall into Civil, Criminal, Private, and Public. Criminal law typically addresses the rules that govern the behavior of individuals. Whereas, civil impacts both institutions, governments as well as individual people. Public law affects society as a whole, and typically governs relationships between individuals and the government, whereas, private law regulates the relations between individuals or institutions, rather than relations between them and the government.
+
+[00:00:41]
+Although this is a general description, there are specific laws that we are concerned with for this course, one caveat. For this discussion, I will focus on types of laws from a US-centric point of view, but equivalent practices are found in most other countries, not just in the United States.
+
+[00:00:59]
+For this course, some of the AI and machine learning powered applications we will examine will fall into a few regulated domains. These are domains in which there are rules regulating both conduct and business practices in order to ensure the common good. Regulations around credit makes it unlawful for any creditor to discriminate against any applicant with respect to any aspect of a credit transaction.
+
+[00:01:25]
+Thus, for example, when companies want to market a new credit card to potential customers, they probably should not specifically advertise a high interest credit card to low income families and then low interest credit card to high income families. Regulations around education prohibits discrimination in any federally funded education program or activity with a goal of ensuring that all individuals are provided equal educational opportunities, free of discrimination and harassment.
+
+[00:01:59]
+Regulations around employment regulates employment practices that discriminate and/or retaliate against any employee or an applicant for employment. Regulations around housing and public accommodation works to protect an individual's right to access housing, free from discrimination and the right to patronize places of businesses that provide public accommodations. Most of these regulated domains focus on protection against discrimination.
+
+[00:02:29]
+This is when decisions are made on the basis of human characteristics such as age or gender, or such as being a veteran. Discrimination can be committed by an individual or group of individuals either deliberately, or consciously. Institutional-based discrimination is based on institutional practices that lead to unequal selection or bias, such as membership status achieved only by nomination from a current member or based on merit such as national origin that are based only on factors that are not equally represented in all affected groups.
+
+[00:03:08]
+Discrimination and bias are sometimes used interchangeably. But note that bias is a preference for or against something. It can be both positive as well as negative. For example, saying Georgia Tech students are ethical and smart, could be a positive bias. As long as it's not used to discriminate against others.
+
+[00:03:29]
+Discrimination relates to the actions taken based on a bias. It comes about when an individual or institution puts its thoughts, feelings about a specific person or group of people into action. Someone who just feels uneasy about non Georgia Tech students is biased. Someone who won't hire them is practicing discrimination.
+
+[00:03:54]
+I mentioned earlier that discrimination occurs when decisions or actions are made on the basis of human characteristics on the basis of membership in a protected class group. In the US, there are a number of protected classes that the federal law recognizes. Race, color, sex, religion, national origin, citizenship, age, pregnancy, familial status, disability status, veteran status, and genetic information.
+
+[00:04:26]
+Many state laws also gives certain protected groups, special protection against discrimination. I'm not going to go over all of these, but basically, if you are human, one of your characteristics is probably protected by one of these classes. So how do we know if an individual or group has face discrimination?
+
+[00:04:45]
+One way is to use numerical analysis based on data, to show that groups are treated differently with some statistical significance. We'll dive into the tools available for carrying out statistical analysis of data in the next module to help us tease out this information. The other is using direct evidence such as conversations and statements that directly relate the adverse action taken against the individual to their membership in a protected class.
+
+[00:05:13]
+This type of evidence, although important in many civil cases, will not be addressed in this course. Lastly, let's briefly discuss the difference between equality of opportunity versus the equality outcome. Equality of opportunity focuses on ensuring that decision making processes treat similar people, similarly on the basis of relevant features.
+
+[00:05:37]
+For example, say, two Georgia Tech students are taking a new graduate computer science course. Given that all Georgia Tech students are capable and confident, both students have an equal opportunity to succeed in this course. On the other hand, let's take equality of outcome which is the notion that forces decision making to treat similarly dissimilar people.
+
+[00:06:01]
+Similarly, on the belief that their current the similarity is a result of past injustices. So taking the same example, let's assume that for this CS course, the very first assignment requires students to programme and ethical machine learning algorithm. Although the professor prefers Python, to ensure equality of outcome, the professor allow students to use any programming language of choice, since she realizes that students all come with different programming experiences.
+
+[00:06:31]
+So this question of which approach is unbiased, our fair is where ethics comes in. Equality of outcome could result in bias towards one group, whereas equality of opportunity could result in bias towards another. With some problems in this course, there may be no clear cut right or wrong answer, but you should be careful to ground your answer in data, in facts, in comparison measures.
+
+[00:06:58]
+Your opinions and feelings are valid, but you should use the tools learn to validate them. In this course, I want you to master being comfortable with being uncomfortable. Algorithms can be part of the solution, but this is not an easy problem to fix.
+

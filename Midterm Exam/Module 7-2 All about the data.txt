@@ -1,0 +1,48 @@
+[00:00:00]
+>> The most important part of stats, besides the algorithms, is the data. We want to extract good insights about the data. But the fact is, we don't have access to every single data point that could possibly exist. Here's an example. Say we have a population of college students in the US.
+
+[00:00:22]
+It would be nice to use predictive analytics to identify which student will have troubles in the new ethical AI class, so that perhaps we can provide some additional AI based tutoring, to help before their grade drops. We might take a sample of college students that are rolled in similar classes, same machine learning or artificial intelligence.
+
+[00:00:46]
+The sample, which would be Georgia Tech students, would be taken from a sampling of the entire population of college students. Because after all, we probably don't have access to data from other colleges. And there's probably not enough data on students who have taken the ethical AI class quite yet.
+
+[00:01:07]
+We create some insights based on analyzing the sample and come up with predictions on which students do well and which do not. We then apply these results to any and all college students that then enroll in the ethically AI class and may even extend it to any machine learning or AI class, or any class in general, depending on how confident we are in our analysis.
+
+[00:01:34]
+So let's talk a little bit about this data. Since it's the most important part of stats, besides the algorithms, what is data? Data represents facts and figures. Collected, summarized, analyzed or interpreted. Sometimes, it's in a raw form, such as your individual shopping patterns. Sometimes, it's in summarized form, such as shopping patterns of college educated women, between the ages of 40 and 50.
+
+[00:02:05]
+It can also be interpreted. For example, shopping patterns of all adults that like fast cars. I might represent my data, based on this fast car interpretation, by collecting data from all adults that own Ferraris and Lamborghinis. We can represent data using different types. It can have a quantitative or qualitative value.
+
+[00:02:29]
+For example, I can represent age as a quantitative value of 18, or I can represent age as a qualitative value of young. Data can be continuous, in which based on whatever unit you choose, it can be divisible by that unit. For example, if we choose integer as our unit of measure, age can be represented by a continuous value from zero to some large value.
+
+[00:02:57]
+Ordinal rank data, represents data in some ranked order. For example, grades can be represented by F, D, C, B and A, with f being ranked less than d, d being ranked less than c and so on. And notice these divisions are not necessarily equal. The quantitative values associated with F, for example, 0 to 59 points, has a larger range than the quantitative values associated with A, for example, 90 to 100.
+
+[00:03:29]
+There is also categorical or discrete values, where data consists of categories of data. This is slightly different than ordinal, although it could look the same. For example, I could represent grades in categories. High achiever for A, to low achiever for F. But in another example that doesn't look like ratings or rankings, I could represent gender identity in categories, male, female, non-binary, gender fluid, for example.
+
+[00:04:01]
+Here are some quick examples to reinforce this concept of data types. Say that Melissa has a GRE score of 160. While, Kevin has a GRE score of 150. GRE scores are quantitative and continuous. And our unit of measure is a score. Knowing this, we can then analyze the data to output a quantitative assessment.
+
+[00:04:23]
+For example, Melissa scored 10 points higher than Kevin. Say that we want to do some predictive analysis based on a student's class standing. We thus decide to represent undergraduate students at Georgia Tech, using a non numeric label such as freshmen, sophomore, junior, senior. Of course then we get into this dilemma of, how do we categorize a fifth year senior?
+
+[00:04:47]
+So, alternatively, we can represent class standing with a numeric score, such as one for freshmen, two five for a senior, plus, plus. As a roboticist, I can't help myself but occasionally throw in a robot example, so here's one for you. So robots come in all shapes and sizes, just like people.
+
+[00:05:08]
+So if I'm thinking about selecting a robot for an application with small children versus adults, versus, say, for manufacturing. I probably don't wanna use quantitative values such as two by two by three meters. I probably instead choose to classify a robot's dimensions using a categorical scale such as small, medium large, and human-killer size.
+
+[00:05:32]
+Alternatively, a numeric code could be used for size. Lastly, I wanna talk about cross-sectional data versus time series data, since this impacts how we analyze data. In cross-sectional data, data is collected at the same, or approximately the same point in time. For example, if we wanna predict how many drivers Amazon should hire during the holiday buying season, they might want to collect the number of Amazon drivers assigned in the prior year and which ones were assigned to which county Counties in Georgia.
+
+[00:06:06]
+They could then cross-reference this information with the number of sales and number of complaints in each of those counties, to determine where the gaps might be for the new holiday season. On the other hand, time-series data is that data collected over several time periods. For example, if Amazon wanted to forecast over the entire year, how many drivers to contract with and how long those contracts should last.
+
+[00:06:34]
+They might collect data from the previous year on the number of Amazon drivers assigned to Metro Atlanta, in each of the last 12 months. They may also want to cross reference this time series data with a number of sales and complaints, in order to accomplish their forecasting task.
+

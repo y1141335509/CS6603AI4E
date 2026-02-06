@@ -1,0 +1,3 @@
+[00:00:00]
+>> This was just a very brief coverage of Python. Since this is not a Python programming course, this information was provided to just point you in the right direction, to really get you exploring the basics of Pandas. So to get a little bit more in depth, try your hand and practice with the tutorial, Reading Data Files, Data Frames and Data Selection that's found at the link website.
+

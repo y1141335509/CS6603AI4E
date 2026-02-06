@@ -1,0 +1,3 @@
+[00:00:00]
+>> So again, this was just a brief coverage, bits and pieces of descriptive statistics using Python to point you in the right direction. To really get you exploring the basics of using Pandas for descriptive statistics, go ahead and try your hand with the tutorial aggregation and grouping that's found at the linked website.
+

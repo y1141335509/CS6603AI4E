@@ -1,0 +1,36 @@
+[00:00:00]
+>> First, let's define privacy. More specifically data or information privacy. Data privacy covers the relationships between the collection and dissemination of data, and the public expectation of privacy. Given all the data we're either eagerly uploading or that is collected about us, is now becoming increasingly amazingly accurate to target us.
+
+[00:00:30]
+As I discussed previously, targeting is no longer about advertising to us. It's also about changing behavior and making us more efficient. In some cases, it's also about improving our quality of life, ensuring better educational health opportunities. Of course, with the positive aspects of AI and data use, there are also the negative unethical aspects.
+
+[00:00:56]
+The issue is that with the ability to share individual pieces of data about us, across organizations, comes to ability to represent us as a whole. I might upload a picture of my kid for example, playing his saxophone to Facebook. And then I go to Amazon and purchase a book about the top 100 engineering colleges in the US.
+
+[00:01:19]
+Guess what? I've just provided a great indication to some high price college looking for desperate parents that maybe it's the perfect time to send that. Please join us for a free informational session about college. Fear not though. There are regulations that govern companies' use of our data. If data related to financial services such as provided by banks, the Financial Service Modernization Act requires that customers receive a notice disclosing an organization's privacy policies.
+
+[00:01:54]
+And lets customers request that their information not be shared with their parties. Of course, think about how many credit cards you might currently have in your possession today. Do you even remember receiving that notice, among all the other pieces of information and disclosures you've received? The Federal Privacy Act protects us against the US government's invasion of our privacy.
+
+[00:02:17]
+The purpose of the Privacy Act is to balance the government's need to maintain information about individuals with the rights of individuals to be protected against unwanted invasions of their privacy by federal agencies. Of course there are 12 exceptions to this protection. Such as for law enforcement purposes, or congressional investigations, and a bunch of other administrative purposes.
+
+[00:02:43]
+In addition, recently, an executive order was signed that eliminates Privacy Act protections for foreigners, IE, it now only applies to United States citizens and lawful permanent residents. Finally, the Electronic Communications Privacy Act is primarily designed to prevent unauthorized government access to private electronic communications. The primary exceptions typically depend on the perceived importance of the privacy interest.
+
+[00:03:14]
+And that's ranged from requiring a subpoena, a special court order, or a search warrant. Do you ever think about how much your cellphone provider knows about you? Where you go? How long do you stay there? And whom you talk to and for how long? Do you think your provider should be able to sell or share that information with anyone for any reason?
+
+[00:03:38]
+Yes or no? The privacy of customer information section of the common carrier regulation states that any proprietary information collected shall be used explicitly for providing services and not for any marketing purposes. In other words, common carriers should not be able to sell your information just because they want to.
+
+[00:04:00]
+Common carriers include companies such as Verizon and AT&T. Common carriers do not include other companies that collect equivalent information, like Facebook or Twitter. And lastly, we have HIPAA, the Health Insurance Portability and Accountability Act. HIPAA impacts all healthcare organizations including small doctor practices, health clinics, life insurance, and yes even universities.
+
+[00:04:27]
+The act requires organizations that retain healthcare information to protect this information, as well as severely restrict access to and dissemination of this information to others without consent. Interestingly, the application of HIPAA protection isn't quite clear to our personal devices such as cell phones or wearables. The application of HIPAA to our personal data is quite complicated and depends for example on who is storing and using the data.
+
+[00:04:59]
+For example, if your data is being transmitted to your doctor, it's HIPAA protected, since your doctor is a regulated entity under HIPPA. On the other hand, if you transmit your data to your favorite fitness tracking app or social media application, it's not likely to be covered by HIPPA, at least based on the rules of today.
+

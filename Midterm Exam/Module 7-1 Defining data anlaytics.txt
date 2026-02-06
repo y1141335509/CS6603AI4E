@@ -1,0 +1,30 @@
+[00:00:00]
+>> Stats, statistical analysis, data analytics, these terms are often used interchangeably, but technically speaking, they are slightly different. For this class, we are going to use them as equivalent terms as if they are the same. In this course we'll talk about two types of stats, descriptive stats and inferential stats.
+
+[00:00:23]
+Differential stats a methods and measures used to organize, summarize and present data in an informative way. For example, by summarizing data using frequency tables or histograms, or counterizing a dataset by using its mean and variance. We'll define these terms later. Inferential analytics, on the other hand, are methods and measures used to determine something interesting about a population on the basis of a sample.
+
+[00:00:57]
+It hinted a little about populations and sampling in an earlier module will also go more in depth into inferential statistics based on this concept later on. So what's the difference between big data and data analytics. Data analytics focuses on gaining meaningful insight from a dataset, regardless of the size of that dataset.
+
+[00:01:25]
+Big data, is also focused on gaining insights but with an assumption that the size of the data require special considerations and possibly the employment of different methods in order to deal with the immense size constraints. In this course, most of the methods we discuss can be applied to large datasets.
+
+[00:01:47]
+Although in a few cases, additional filters might need to be applied in order to do so. Don't worry though, the datasets that you'll problem solve with in this course will be limited to something manageable, so that you will not need large amounts of compute power. First of, I'll use AI, artificial intelligence, ML, machine learning and DL, deep learning interchangeably in this course.
+
+[00:02:19]
+In truth though, artificial intelligence is the superset of machine learning, i.e all methods and machine learning fall under AI, but not all of the methods in AI fall under the machine learning. Deep learning is the same as in deep learning is a subset of machine learning. There are tons of definition for AI, machine learning, and deep learning.
+
+[00:02:44]
+One dictionary definition of AI is, the capability of a machine to imitate intelligent human behavior. For ML, one definition is, the process by which a computer is able to improve its own performance by continuously incorporating new data into an existing statistical model. And for DL it is, deep learning is a subset of machine learning where artificial neural networks, algorithms inspired by the human brain, learn from large amounts of data.
+
+[00:03:18]
+Of course, I don't really care what definition you use, or even like, what really only matters is what you do with it, especially as it relates to data analytics. Again, some use AI and data analytics interchangeably but they are not the same thing. Well, data analytics has a broad range of use cases.
+
+[00:03:40]
+These use cases involve using analytics tools, which might include AI, but might not. AI also has a broad range of use cases but AI is not used for analytics use cases alone. Both data analytics tools and AI algorithms now require quality data. Without an appropriate amount of quality data, these tools will not be able to make accurate predictions or provide the best insights.
+
+[00:04:11]
+Although the data analytics of the past use the wide range of analytic tools, which included forecasting and pattern matching, for example, the new dawn of data analytics is increasingly using machine learning to solve complex problems and provide better insights into the data.
+

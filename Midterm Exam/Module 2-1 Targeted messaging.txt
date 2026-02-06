@@ -1,0 +1,45 @@
+[00:00:00]
+>> Let's start by doing a thought exercise. How many of you are avid Facebook users or maybe you engage more with Twitter or Instagram? In a few seconds I want you to pause the video and do four things. One, go to your Facebook or Twitter page, two scroll down through the next 15 posts, three count how many of those posts are ads are sponsored posts and four determine what percentage of those seem to be of interest to you.
+
+[00:00:28]
+When you're done, come back and continue with the video. So did anything surprise you? As you scroll down your post when did you see your first sponsored post? Was it the third one or the six? As you continue to scrolling, when did you see the next sponsored ad or post?
+
+[00:00:42]
+Was it the ninth post, the fifteen post? Now think about it. How many of those posts seem relevant where you might have been tempted to click or like or even drill a bit to see what was being offered. Your online behaviors and actions betray you and companies know this.
+
+[00:01:01]
+Do you follow the New York Yankees, you're more likely to see ads from restaurants in the Bronx. Have you recently liked posts from Georgia Tech? That's a piece of data that can be used to infer that your educational status is college educated. When you see those sponsor's ad on your feed, whether it's Facebook, Twitter, Instagram, or any other online platform, companies have identified you as a target.
+
+[00:01:27]
+Now in the beginning the question company's have to figure out is whether they have you identified as the right or wrong target for their product or services. This is a bit of a trial and error process. I would more likely to purchase my new gadget on men. Do I get more interest with married individuals or singles in the age range of 40 to 50.
+
+[00:01:47]
+When you click on like repost or retweet, that's the signal that lets companies know that they have your profile and it's the right target for them. The more data they collect, the more they can hone into their ideal target audience. And the fact is, is not just large companies that have this power pretty much anyone can target an audience for advertisement.
+
+[00:02:11]
+Have a new cat video you want people to share? That show you know who likes cat videos, with enough funding and patients the power of analytics is in everyone's hands. Of course, those analytics and the specific data being collected is only available in raw form to a few key players.
+
+[00:02:29]
+And once you consent to using their platforms, there is really no filters on what data can be collected about you. So maybe you're not worried about this. Maybe you believe that given all the information that's out there, how could any system possibly target you? So let's do a quick exercise.
+
+[00:02:46]
+Go to the website aboutmyinfo.org and the section how unique are you? Enter your birthday, gender and Zipcode, then click submit. If you are a resident of the US, try the Georgia Texan code of 30332. With high probability there was about one of you, based on the information you provided.
+
+[00:03:06]
+With very little information then, it would be pretty easy to target you if a company had this data. So maybe you realize long a go that you don't wanna provide too much personal information to online platforms. Perhaps you've given a fake birth month and a birth year that is also minus a year or two.
+
+[00:03:24]
+Perhaps you've given a fake Zipcode when you set up your profile to access that new service provided by company X. Alas, you might not realize whenever you log into your computer, your IP address, ie the address or logical location of your computer, when is connected to the Internet is discoverable information.
+
+[00:03:45]
+And there are a number of services out there like IBMs IPT location web service, that can translate IPs to country code, latitude and longitude, and even Zipcode. And if you look at the results from the about my info website, even knowing your birth year without a birth month, hits a little close to home.
+
+[00:04:07]
+So thinking back to those sponsored post or ads on your feed, some of them should have been relevant and some not. An how you should have an informal understanding of why. This type of targeting was not possible 20 years ago. And every day that passes, as more and more data gets collected, as we continue to provide more insights into our preferences, behaviors, likes and dislikes, organizations are learning more about us.
+
+[00:04:33]
+Targeted advertising for increasing sales was, of course the original goal. But if we would just worried about ads, this course would not be needed. The problem now is that with all that data about us out there, tools had to be designed to find insights based on that data.
+
+[00:04:50]
+And now with those tool organizations and individuals can do a lot more of the choose. Which leads us to our next discussion focused on algorithms, AI and machine learning algorithms specifically that are based on our data. And these algorithms now do more than just targeted advertisement.
+
